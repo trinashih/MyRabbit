@@ -1,0 +1,25 @@
+{
+  "name": "Mint Companion — Squished Surprise",
+  "purpose": "Preserves the accidentally funny first assembly as a future expression/pose.",
+  "canvas": [640, 720],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "body", "file": "body.png", "x": 64, "y": 316, "width": 512, "z": 10},
+    {"name": "ear_left", "file": "ear_droop_left.png", "x": 54, "y": 146, "width": 205, "z": 20},
+    {"name": "ear_right", "file": "ear_droop_left.png", "x": 381, "y": 146, "width": 205, "z": 20, "mirror": true},
+    {"name": "head", "file": "head_base.png", "x": 110, "y": 104, "width": 421, "z": 30},
+    {"name": "eye_left", "file": "eye_normal_left.png", "x": 205, "y": 285, "width": 88, "z": 40},
+    {"name": "eye_right", "file": "eye_normal_left.png", "x": 347, "y": 285, "width": 88, "z": 40, "mirror": true},
+    {"name": "pupil_left", "file": "pupil_left.png", "x": 225, "y": 304, "width": 49, "z": 50},
+    {"name": "pupil_right", "file": "pupil_left.png", "x": 366, "y": 304, "width": 49, "z": 50, "mirror": true},
+    {"name": "mouth", "file": "mouth_closed.png", "x": 274, "y": 461, "width": 92, "z": 60}
+  ],
+  "anchors": {
+    "head_pivot": [320, 405],
+    "ear_left_pivot": [214, 178],
+    "ear_right_pivot": [426, 178],
+    "eye_left_center": [249, 338],
+    "eye_right_center": [391, 338],
+    "mouth_center": [320, 472]
+  }
+}

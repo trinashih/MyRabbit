@@ -38,6 +38,31 @@ source .venv/bin/activate
 
 ## Usage
 
+Launch the first static desktop-pet prototype:
+
+```powershell
+python -m desktop_pet.app
+```
+
+The pet starts at the bottom-right of the desktop, stays above normal windows,
+can be dragged with the left mouse button, and closes with a right click.
+
+The approved default assembly lives in
+`characters/companion_v1/character.json`. The accidentally funny original
+assembly is intentionally preserved as
+`characters/companion_v1/presets/funny_squished.json` for a future triggered
+expression:
+
+```powershell
+python -m desktop_pet.app --character characters/companion_v1/presets/funny_squished.json
+```
+
+Render the configured character without launching the desktop window:
+
+```powershell
+python -m tools.render_character characters/companion_v1/character.json preview.png
+```
+
 Upscale with Lanczos (alpha is preserved):
 
 ```powershell
@@ -85,6 +110,12 @@ MyRabbit/
 │   ├── split_sheet.py
 │   ├── align_assets.py
 │   └── sprite_sheet.py
+├── desktop_pet/
+│   ├── app.py
+│   └── character.py
+├── characters/
+│   └── companion_v1/
+│       └── character.json
 ├── assets/
 │   ├── original/
 │   ├── cleaned/
