@@ -35,3 +35,15 @@ def test_funny_first_assembly_is_preserved() -> None:
     )
     assert character.name == "Mint Companion — Squished Surprise"
     assert character.render().size == (640, 720)
+
+
+def test_side_lying_pose_renders() -> None:
+    character = Character.load(
+        PROJECT_ROOT
+        / "characters"
+        / "companion_v1"
+        / "poses"
+        / "lie_awake_side.json"
+    )
+    assert character.name == "Mint Companion — Side Lie Awake"
+    assert character.render().size == (1050, 650)
