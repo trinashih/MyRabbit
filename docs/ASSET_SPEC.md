@@ -79,6 +79,31 @@ Rear assets live under `assets/parts/companion_v1/rear/`.
 Their rendered alpha bounds are aligned with the standard seated pose: visible
 top `y=161`, visible bottom `y=889`.
 
+## Approved Full-Side Seated Pose
+
+Configuration:
+`characters/companion_v1/poses/side_full_sit_neutral.json`
+
+- Canvas: `800×900`.
+- Body: `side_full/body_side_sit_chubby_color_warm_v5.png`,
+  `(187, 374)`, width `563`.
+- Bound neutral head:
+  `side_heads/neutral_medium_ear_color_warm_v8.png`, `(90, 102)`,
+  width `504`.
+- Ground reference: `y=830`.
+- Mouse tracking: disabled because the side face and ears are baked into one
+  registered head.
+
+This pose was calibrated directly beside the approved front desktop pet. The
+body is shortened and widened, the final composition is three percent smaller
+than the larger comparison draft, and the head is shifted toward the face
+direction. It uses the medium-length ear revision. Mint fur is hue-matched
+toward the approved front assets, while cream fur is warmed toward the front
+pose's ivory tone.
+
+Do not return to the taller blue-green body or extra-long side ear unless a
+specific animation requires a new variant.
+
 ## Handheld Props
 
 Transparent prop assets live under:

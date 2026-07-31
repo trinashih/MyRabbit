@@ -40,8 +40,13 @@ When starting work, read this file first, then inspect the repository before pro
   one-pixel/eight-pixel vertical offsets. These placements are provisionally
   accepted and recorded in `docs/ASSET_SPEC.md`.
 - The owner wants a complete, high-quality result and does not want the project reduced to a shortcut MVP.
+- The approved strict-side seated pose is
+  `characters/companion_v1/poses/side_full_sit_neutral.json`. It uses the
+  chubby warm-color body and medium-ear warm-color bound head. Its scale,
+  ground line, head placement, and palette were calibrated directly beside
+  the approved front desktop pet.
 
 ## Next Step
-Revisit prop-hand calibration only when a named visual defect is found. The
-next art milestone can proceed without changing the provisionally accepted
-prop compositions.
+Reuse the approved strict-side seated scale, ground line, warm palette, and
+head-to-body relationship for lying and standing side poses. Do not
+recalibrate the seated pose without a named visual defect.
