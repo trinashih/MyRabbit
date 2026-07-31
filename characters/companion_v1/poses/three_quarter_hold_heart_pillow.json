@@ -1,0 +1,14 @@
+{
+  "name": "Mint Companion — Hold Heart Pillow",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "tail", "file": "lie_side/tail_lie_side.png", "x": 600, "y": 720, "width": 112, "z": 5},
+    {"name": "body", "file": "body_hold_props_v6.png", "x": 175, "y": 338, "width": 500, "z": 10},
+    {"name": "head", "file": "three_quarter_heads/happy_closed.png", "x": 155, "y": 90, "width": 560, "z": 20},
+    {"name": "prop", "file": "props/heart_pillow_v1.png", "x": 251, "y": 494, "width": 340, "z": 30},
+    {"name": "palm_left", "file": "palm_left_from_body_v1.png", "x": 217, "y": 550, "width": 127, "z": 40},
+    {"name": "palm_right", "file": "palm_right_from_body_v1.png", "x": 488, "y": 567, "width": 144, "z": 40}
+  ],
+  "interaction": {"mouse_tracking": false, "reason": "Full-head prop-holding pose"}
+}

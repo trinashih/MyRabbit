@@ -1,0 +1,14 @@
+{
+  "name": "Mint Companion — Hold Envelope",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "tail", "file": "lie_side/tail_lie_side.png", "x": 600, "y": 720, "width": 112, "z": 5},
+    {"name": "body", "file": "body_hold_props_v6.png", "x": 175, "y": 338, "width": 500, "z": 10},
+    {"name": "head", "file": "three_quarter_heads/neutral.png", "x": 155, "y": 90, "width": 560, "z": 20},
+    {"name": "prop", "file": "props/envelope_v1.png", "x": 256, "y": 514, "width": 330, "z": 30},
+    {"name": "forearm_left", "file": "forearm_left_from_body_v1.png", "x": 217, "y": 550, "width": 127, "z": 40},
+    {"name": "forearm_right", "file": "forearm_right_hold_v5.png", "x": 478, "y": 525, "width": 144, "z": 40}
+  ],
+  "interaction": {"mouse_tracking": false, "reason": "Full-head prop-holding pose"}
+}

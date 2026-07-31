@@ -34,8 +34,14 @@ When starting work, read this file first, then inspect the repository before pro
 - `body_hold_props_v6.png` is the current approved prop-holding body: upright torso, three-digit front paws, round near-ground belly, complete hind-paw pads, ground-level thigh tufts, and safe lower canvas padding.
 - The prop-holding neutral composition uses an 800×900 canvas, body at `(175, 338)` with width `500`, and full head at `(155, 90)` with width `560`.
 - Envelope, coffee mug, heart pillow, mint Christmas bauble, pink-purple glass Christmas bauble, and carrot prop assets have been prepared with transparency.
-- Prop scale, placement, and paw-over-object masking are not approved yet.
+- All six props now have paw-over-object compositions. General props use a
+  left hand extracted from the approved body and a dedicated short right
+  forearm. The heart pillow has palm-only overlays, and the carrot has its own
+  one-pixel/eight-pixel vertical offsets. These placements are provisionally
+  accepted and recorded in `docs/ASSET_SPEC.md`.
 - The owner wants a complete, high-quality result and does not want the project reduced to a shortcut MVP.
 
 ## Next Step
-Compose each approved prop with the prop-holding pose, calibrate its size and position, and add foreground paw masks so the paws visibly grip the object.
+Revisit prop-hand calibration only when a named visual defect is found. The
+next art milestone can proceed without changing the provisionally accepted
+prop compositions.

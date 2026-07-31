@@ -103,6 +103,23 @@ calibrate:
 - foreground paw masks;
 - whether the prop obscures too much of the face or belly.
 
+### Provisional Holding Layers
+
+The current prop compositions use dedicated foreground hand layers above each
+prop. Keep the prop below the hands and above the full head/body layers.
+
+- General left hand: `forearm_left_from_body_v1.png`, `(217, 550)`, width `127`.
+- General right hand: `forearm_right_hold_v5.png`, `(478, 525)`, width `144`.
+- Carrot left hand: `(217, 551)`, width `127`.
+- Carrot right hand: `(478, 534)`, width `144`.
+- Heart pillow uses palm-only layers because the general forearms look
+  unnatural against the wide pillow:
+  - left: `palm_left_from_body_v1.png`, `(217, 550)`, width `127`;
+  - right: `palm_right_from_body_v1.png`, `(488, 567)`, width `144`.
+
+These placements are provisionally accepted. Do not normalize them back to one
+shared coordinate set without a new visual review.
+
 ## Naming
 
 - Version generated revisions with `_v1`, `_v2`, and so on.
