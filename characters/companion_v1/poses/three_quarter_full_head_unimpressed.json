@@ -1,0 +1,14 @@
+{
+  "name": "Mint Companion — Three Quarter Full Head Unimpressed",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "tail", "file": "lie_side/tail_lie_side.png", "x": 600, "y": 720, "width": 112, "z": 5},
+    {"name": "body", "file": "body_three_quarter_left_v3.png", "x": 175, "y": 375, "width": 500, "z": 10},
+    {"name": "head", "file": "three_quarter_heads/unimpressed.png", "x": 65, "y": 90, "width": 560, "z": 30}
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Full-head special pose"
+  }
+}

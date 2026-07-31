@@ -28,10 +28,14 @@ At the end of any substantial work session, update the `Current State` section b
 When starting work, read this file first, then inspect the repository before proposing a new approach.
 
 ## Current State
-- The desktop-pet project is in active development.
-- Significant effort is currently going into drawing and preparing individual character parts.
+- The first static desktop-pet renderer and modular character-pack loader are working.
+- Approved front, side-lying, three-quarter, mirrored three-quarter, and rear pose assets exist.
+- Six full-head three-quarter expressions are available for special static states where mouse tracking is disabled.
+- `body_hold_props_v6.png` is the current approved prop-holding body: upright torso, three-digit front paws, round near-ground belly, complete hind-paw pads, ground-level thigh tufts, and safe lower canvas padding.
+- The prop-holding neutral composition uses an 800×900 canvas, body at `(175, 338)` with width `500`, and full head at `(155, 90)` with width `560`.
+- Envelope, coffee mug, heart pillow, mint Christmas bauble, pink-purple glass Christmas bauble, and carrot prop assets have been prepared with transparency.
+- Prop scale, placement, and paw-over-object masking are not approved yet.
 - The owner wants a complete, high-quality result and does not want the project reduced to a shortcut MVP.
-- Future updates should add concrete asset specifications, approved dimensions, pivots, layer order, and naming rules as they become known.
 
 ## Next Step
-Inspect the existing asset files and document the actual current production standard before generating or modifying more parts. Add those details under `docs/ASSET_SPEC.md`, then keep that document synchronized with implementation changes.
+Compose each approved prop with the prop-holding pose, calibrate its size and position, and add foreground paw masks so the paws visibly grip the object.

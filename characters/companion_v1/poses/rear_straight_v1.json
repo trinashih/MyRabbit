@@ -1,0 +1,15 @@
+{
+  "name": "Mint Companion — Rear Straight",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "rear_character", "file": "rear/rear_straight_v1.png", "x": 77, "y": 149, "width": 646, "z": 10}
+  ],
+  "anchors": {
+    "top_y": 161,
+    "ground_y": 889,
+    "center_x": 400,
+    "ear_tip_left": [177, 507],
+    "ear_tip_right": [623, 507]
+  }
+}

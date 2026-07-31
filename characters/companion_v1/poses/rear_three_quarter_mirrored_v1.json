@@ -1,0 +1,23 @@
+{
+  "name": "Mint Companion — Rear Three Quarter Mirrored",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "rear_character",
+      "file": "rear/rear_three_quarter_v1.png",
+      "x": 76,
+      "y": 149,
+      "width": 649,
+      "z": 10,
+      "mirror": true
+    }
+  ],
+  "anchors": {
+    "top_y": 161,
+    "ground_y": 889,
+    "center_x": 400,
+    "ear_tip_near": [590, 514],
+    "ear_tip_far": [200, 489]
+  }
+}

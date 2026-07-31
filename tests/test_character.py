@@ -189,3 +189,21 @@ def test_three_quarter_expression_variants_render() -> None:
             / pose_name
         )
         assert character.render().size == (800, 900)
+
+
+def test_rear_pose_variants_share_standard_canvas() -> None:
+    pose_names = (
+        "rear_straight_v1.json",
+        "rear_three_quarter_v1.json",
+        "rear_three_quarter_mirrored_v1.json",
+    )
+
+    for pose_name in pose_names:
+        character = Character.load(
+            PROJECT_ROOT
+            / "characters"
+            / "companion_v1"
+            / "poses"
+            / pose_name
+        )
+        assert character.render().size == (800, 900)

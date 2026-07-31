@@ -1,0 +1,16 @@
+{
+  "name": "Standard to Rear Straight",
+  "from": "standard_aligned.json",
+  "to": "../poses/rear_straight_v1.json",
+  "frames": 13,
+  "duration_ms": 90,
+  "constraints": {
+    "canvas": [800, 900],
+    "top_y": 161,
+    "ground_y": 889
+  },
+  "notes": [
+    "Front and rear sprites share the same top and ground lines.",
+    "This crossfade is for silhouette, height, and drooping-ear length validation."
+  ]
+}
