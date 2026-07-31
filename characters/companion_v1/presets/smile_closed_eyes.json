@@ -1,0 +1,24 @@
+{
+  "name": "Mint Companion — Smile Closed Eyes",
+  "canvas": [640, 760],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "body", "file": "body.png", "x": 64, "y": 360, "width": 512, "z": 10},
+    {"name": "ear_left", "file": "ear_droop_left.png", "x": 10, "y": 162, "width": 230, "z": 20},
+    {"name": "ear_right", "file": "ear_droop_left.png", "x": 400, "y": 162, "width": 230, "z": 20, "mirror": true},
+    {"name": "head", "file": "head_base.png", "x": 90, "y": 40, "width": 460, "z": 30},
+    {"name": "blush_left", "file": "blush_left.png", "x": 143, "y": 408, "width": 82, "z": 35, "opacity": 0.45},
+    {"name": "blush_right", "file": "blush_left.png", "x": 415, "y": 408, "width": 82, "z": 35, "mirror": true, "opacity": 0.45},
+    {"name": "eye_left", "file": "expressions/eye_closed_happy_left.png", "x": 170, "y": 345, "width": 100, "z": 40},
+    {"name": "eye_right", "file": "expressions/eye_closed_happy_left.png", "x": 370, "y": 345, "width": 100, "z": 40, "mirror": true},
+    {"name": "mouth", "file": "mouth_closed.png", "x": 274, "y": 421, "width": 92, "z": 60}
+  ],
+  "anchors": {
+    "head_pivot": [320, 402],
+    "ear_left_pivot": [206, 204],
+    "ear_right_pivot": [434, 204],
+    "eye_left_center": [220, 364],
+    "eye_right_center": [420, 364],
+    "mouth_center": [320, 432]
+  }
+}

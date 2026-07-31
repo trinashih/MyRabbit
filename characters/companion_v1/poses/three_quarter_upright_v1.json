@@ -1,0 +1,28 @@
+{
+  "name": "Mint Companion — Three Quarter Upright Ears",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "tail", "file": "lie_side/tail_lie_side.png", "x": 600, "y": 720, "width": 112, "z": 5},
+    {"name": "body", "file": "body_three_quarter_left_v3.png", "x": 175, "y": 375, "width": 500, "z": 10},
+    {"name": "ear_left", "file": "ear_upright_left.png", "x": 145, "y": 45, "width": 150, "z": 20},
+    {"name": "ear_right", "file": "ear_upright_left.png", "x": 392, "y": 45, "width": 150, "z": 20, "mirror": true},
+    {"name": "head", "file": "head_base.png", "x": 115, "y": 155, "width": 460, "z": 30},
+    {"name": "blush_left", "file": "blush_left.png", "x": 168, "y": 523, "width": 82, "z": 35, "opacity": 0.45},
+    {"name": "blush_right", "file": "blush_left.png", "x": 440, "y": 523, "width": 82, "z": 35, "mirror": true, "opacity": 0.45},
+    {"name": "eye_left", "file": "eye_normal_left.png", "x": 190, "y": 430, "width": 110, "z": 40},
+    {"name": "eye_right", "file": "eye_normal_left.png", "x": 390, "y": 430, "width": 110, "z": 40, "mirror": true},
+    {"name": "pupil_left", "file": "pupil_left.png", "x": 229, "y": 452, "width": 62, "z": 50},
+    {"name": "pupil_right", "file": "pupil_left.png", "x": 399, "y": 452, "width": 62, "z": 50, "mirror": true},
+    {"name": "mouth", "file": "mouth_closed.png", "x": 299, "y": 536, "width": 92, "z": 60}
+  ],
+  "anchors": {
+    "head_pivot": [345, 517],
+    "ear_left_pivot": [252, 243],
+    "ear_right_pivot": [435, 243],
+    "eye_left_center": [245, 492],
+    "eye_right_center": [445, 492],
+    "mouth_center": [345, 547],
+    "tail_pivot": [606, 785]
+  }
+}

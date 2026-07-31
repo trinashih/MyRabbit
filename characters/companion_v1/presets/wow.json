@@ -1,0 +1,26 @@
+{
+  "name": "Mint Companion — Wow",
+  "canvas": [640, 760],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "body", "file": "body.png", "x": 64, "y": 360, "width": 512, "z": 10},
+    {"name": "ear_left", "file": "ear_droop_left.png", "x": 10, "y": 162, "width": 230, "z": 20},
+    {"name": "ear_right", "file": "ear_droop_left.png", "x": 400, "y": 162, "width": 230, "z": 20, "mirror": true},
+    {"name": "head", "file": "head_base.png", "x": 90, "y": 40, "width": 460, "z": 30},
+    {"name": "blush_left", "file": "blush_left.png", "x": 143, "y": 408, "width": 82, "z": 35, "opacity": 0.45},
+    {"name": "blush_right", "file": "blush_left.png", "x": 415, "y": 408, "width": 82, "z": 35, "mirror": true, "opacity": 0.45},
+    {"name": "eye_left", "file": "eye_normal_left.png", "x": 165, "y": 315, "width": 110, "z": 40},
+    {"name": "eye_right", "file": "eye_normal_left.png", "x": 365, "y": 315, "width": 110, "z": 40, "mirror": true},
+    {"name": "pupil_left", "file": "pupil_left.png", "x": 204, "y": 337, "width": 62, "z": 50},
+    {"name": "pupil_right", "file": "pupil_left.png", "x": 374, "y": 337, "width": 62, "z": 50, "mirror": true},
+    {"name": "mouth", "file": "expressions/mouth_wow_v2.png", "x": 294, "y": 408, "width": 52, "z": 60}
+  ],
+  "anchors": {
+    "head_pivot": [320, 402],
+    "ear_left_pivot": [206, 204],
+    "ear_right_pivot": [434, 204],
+    "eye_left_center": [220, 377],
+    "eye_right_center": [420, 377],
+    "mouth_center": [320, 443]
+  }
+}
