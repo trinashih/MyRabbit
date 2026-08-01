@@ -1,0 +1,33 @@
+{
+  "name": "Mint Companion — Side Jump 03 Airborne Preview",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/side_jump/body_03_airborne_v1.png",
+      "x": 120,
+      "y": 300,
+      "width": 650,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_color_warm_v8.png",
+      "x": 30,
+      "y": 50,
+      "width": 504,
+      "z": 30,
+      "rotation_degrees": -3.5
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Bound full-side head for jump-cycle preview"
+  },
+  "anchors": {
+    "head_binding": [30, 50, 504],
+    "derived_from": "animations/side_jump/body_02_takeoff_v1.png",
+    "motion_phase": "airborne_extension"
+  }
+}

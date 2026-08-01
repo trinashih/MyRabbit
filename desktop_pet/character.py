@@ -22,6 +22,7 @@ class Part:
     z: int
     mirror: bool = False
     opacity: float = 1.0
+    rotation_degrees: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -70,5 +71,16 @@ class Character:
                         lambda value: round(value * part.opacity)
                     )
                     layer.putalpha(alpha)
-                canvas.alpha_composite(layer, (part.x, part.y))
+                x = part.x
+                y = part.y
+                if part.rotation_degrees:
+                    unrotated_width, unrotated_height = layer.size
+                    layer = layer.rotate(
+                        part.rotation_degrees,
+                        resample=Image.Resampling.BICUBIC,
+                        expand=True,
+                    )
+                    x -= round((layer.width - unrotated_width) / 2)
+                    y -= round((layer.height - unrotated_height) / 2)
+                canvas.alpha_composite(layer, (x, y))
         return canvas

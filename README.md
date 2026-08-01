@@ -158,3 +158,13 @@ These roadmap items are deliberately not implemented in milestone 1.
 ```powershell
 python -m pytest
 ```
+### Autonomous desktop preview
+
+Run the first complete behavior loop (sit, trot, stop, and turn at screen
+edges):
+
+```bash
+python -m desktop_pet.autonomous
+```
+
+Left-drag moves the pet. Right-click closes it.

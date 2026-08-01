@@ -1,0 +1,34 @@
+{
+  "name": "Mint Companion — Side Jump 05 Compressed Landing Preview",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/side_jump/body_05_landing_v1.png",
+      "x": 120,
+      "y": 352,
+      "width": 650,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_color_warm_v8.png",
+      "x": 30,
+      "y": 102,
+      "width": 504,
+      "z": 30,
+      "rotation_degrees": 3.0
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Bound full-side head for jump-cycle preview"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [30, 102, 504],
+    "derived_from": "animations/side_jump/body_04_descent_v1.png",
+    "motion_phase": "compressed_landing"
+  }
+}

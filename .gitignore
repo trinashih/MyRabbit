@@ -17,3 +17,5 @@ assets/sprites/*
 !assets/parts/companion_v1/
 !assets/parts/companion_v1/*.png
 !assets/sprites/.gitkeep
+.pytest-tmp-*/
+.pytest_tmp_*/

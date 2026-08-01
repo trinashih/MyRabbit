@@ -1,0 +1,33 @@
+{
+  "name": "Mint Companion — Side Jump 02 Takeoff Preview",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/side_jump/body_02_takeoff_v1.png",
+      "x": 150,
+      "y": 352,
+      "width": 650,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_color_warm_v8.png",
+      "x": 60,
+      "y": 102,
+      "width": 504,
+      "z": 30,
+      "rotation_degrees": -2.0
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Bound full-side head for jump-cycle preview"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [60, 102, 504],
+    "derived_from": "animations/side_jump/body_01_anticipation_v3.png"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Mint Companion — Full Side Sit Head Left 40",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "side_full/body_side_sit_chubby_v3.png",
+      "x": 180,
+      "y": 360,
+      "width": 580,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_v6.png",
+      "x": 80,
+      "y": 79,
+      "width": 520,
+      "z": 30
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Temporary front-to-side proportion comparison"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [80, 79, 520]
+  }
+}

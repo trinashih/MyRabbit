@@ -1,0 +1,33 @@
+{
+  "name": "Mint Companion — Side Jump 01 Anticipation Preview",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/side_jump/body_01_anticipation_v3.png",
+      "x": 187,
+      "y": 416,
+      "width": 563,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_color_warm_v8.png",
+      "x": 90,
+      "y": 102,
+      "width": 504,
+      "z": 30,
+      "rotation_degrees": 3.0
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Bound full-side head for jump-cycle preview"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [90, 102, 504],
+    "motion_phase": "anticipation"
+  }
+}

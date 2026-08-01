@@ -1,0 +1,32 @@
+{
+  "name": "Mint Companion — Side Trot 01 Contact Preview",
+  "canvas": [900, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/side_trot/body_rig_trot_01.png",
+      "x": 100,
+      "y": 0,
+      "width": 800,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_color_warm_v8.png",
+      "x": 55,
+      "y": 22,
+      "width": 504,
+      "z": 30
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Bound full-side head for trot-cycle preview"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [55, 22, 504],
+    "motion_phase": "front_reach_rear_push"
+  }
+}

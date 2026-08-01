@@ -1,0 +1,31 @@
+{
+  "name": "Mint Companion — Full Side Sit Color Matched",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "side_full/body_side_sit_chubby_color_v4.png",
+      "x": 187,
+      "y": 374,
+      "width": 563,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_color_v7.png",
+      "x": 90,
+      "y": 102,
+      "width": 504,
+      "z": 30
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Full-side color comparison"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [90, 102, 504]
+  }
+}

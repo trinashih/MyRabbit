@@ -1,0 +1,11 @@
+{
+  "name": "Mint Companion — Full Side Sit Happy Open",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {"name": "body", "file": "side_full/body_side_sit_fur_v2.png", "x": 300, "y": 430, "width": 430, "z": 10},
+    {"name": "head", "file": "side_heads/happy_open.png", "x": 190, "y": 80, "width": 460, "z": 30}
+  ],
+  "interaction": {"mouse_tracking": false, "reason": "Bound full-side head"},
+  "anchors": {"ground_y": 838, "head_binding": [190, 80, 460]}
+}
