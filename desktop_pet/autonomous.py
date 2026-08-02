@@ -19,6 +19,14 @@ from desktop_pet.character import Character
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 POSES_DIR = PROJECT_ROOT / "characters" / "companion_v1" / "poses"
 IDLE_POSE = POSES_DIR / "side_full_sit_neutral.json"
+START_TRANSITION_POSES = (
+    POSES_DIR / "side_transition_01_rise_prepare.json",
+    POSES_DIR / "side_transition_02_start_crouch.json",
+)
+STOP_TRANSITION_POSES = (
+    POSES_DIR / "side_transition_03_stop_brace.json",
+    POSES_DIR / "side_transition_01_rise_prepare.json",
+)
 TROT_POSES = tuple(
     POSES_DIR / name
     for name in (
@@ -32,6 +40,7 @@ TROT_POSES = tuple(
 )
 
 FRAME_INTERVAL_MS = 105
+TRANSITION_INTERVAL_MS = 130
 IDLE_RANGE_MS = (1_600, 3_200)
 RUN_FRAME_RANGE = (24, 42)
 STEP_PIXELS = 7
@@ -42,7 +51,9 @@ class PetState(Enum):
     """Runtime behavior states for the first autonomous loop."""
 
     IDLE = auto()
+    STARTING = auto()
     TROTTING = auto()
+    STOPPING = auto()
 
 
 def _render_on_unified_canvas(pose: Path) -> Image.Image:
@@ -76,6 +87,14 @@ class AutonomousPetWindow(QWidget):
             self._to_pixmap(_render_on_unified_canvas(pose), scale)
             for pose in TROT_POSES
         )
+        start_transition = tuple(
+            self._to_pixmap(_render_on_unified_canvas(pose), scale)
+            for pose in START_TRANSITION_POSES
+        )
+        stop_transition = tuple(
+            self._to_pixmap(_render_on_unified_canvas(pose), scale)
+            for pose in STOP_TRANSITION_POSES
+        )
         mirror = QTransform().scale(-1, 1)
         self._idle_pixmaps = {
             -1: idle,
@@ -88,6 +107,8 @@ class AutonomousPetWindow(QWidget):
                 for frame in trot
             ),
         }
+        self._start_pixmaps = self._directional_pixmaps(start_transition, mirror)
+        self._stop_pixmaps = self._directional_pixmaps(stop_transition, mirror)
 
         self.setWindowTitle("Mint Companion — Autonomous Preview")
         self.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
@@ -115,18 +136,50 @@ class AutonomousPetWindow(QWidget):
             Qt.TransformationMode.SmoothTransformation,
         )
 
+    @staticmethod
+    def _directional_pixmaps(
+        frames: tuple[QPixmap, ...],
+        mirror: QTransform,
+    ) -> dict[int, tuple[QPixmap, ...]]:
+        """Build left- and right-facing copies of a frame sequence."""
+        return {
+            -1: frames,
+            1: tuple(
+                frame.transformed(mirror, Qt.TransformationMode.SmoothTransformation)
+                for frame in frames
+            ),
+        }
+
     def _show_idle(self) -> None:
         self._state = PetState.IDLE
         self._label.setPixmap(self._idle_pixmaps[self._direction])
         self._timer.start(random.randint(*IDLE_RANGE_MS))
 
+    def _start_transition(self) -> None:
+        """Choose a direction and play the two-frame rise/start sequence."""
+        self._state = PetState.STARTING
+        self._frame_index = 0
+        if random.random() < 0.5:
+            self._direction *= -1
+        self._show_transition_frame(self._start_pixmaps)
+
     def _start_trotting(self) -> None:
         self._state = PetState.TROTTING
         self._frame_index = 0
         self._run_frames_remaining = random.randint(*RUN_FRAME_RANGE)
-        if random.random() < 0.5:
-            self._direction *= -1
         self._show_trot_frame()
+
+    def _start_stopping(self) -> None:
+        self._state = PetState.STOPPING
+        self._frame_index = 0
+        self._show_transition_frame(self._stop_pixmaps)
+
+    def _show_transition_frame(
+        self,
+        pixmaps: dict[int, tuple[QPixmap, ...]],
+    ) -> None:
+        self._label.setPixmap(pixmaps[self._direction][self._frame_index])
+        self._timer.start(TRANSITION_INTERVAL_MS)
 
     def _show_trot_frame(self) -> None:
         self._label.setPixmap(self._trot_pixmaps[self._direction][self._frame_index])
@@ -134,14 +187,28 @@ class AutonomousPetWindow(QWidget):
 
     def _tick(self) -> None:
         if self._state is PetState.IDLE:
-            self._start_trotting()
+            self._start_transition()
+            return
+        if self._state is PetState.STARTING:
+            self._frame_index += 1
+            if self._frame_index >= len(START_TRANSITION_POSES):
+                self._start_trotting()
+            else:
+                self._show_transition_frame(self._start_pixmaps)
+            return
+        if self._state is PetState.STOPPING:
+            self._frame_index += 1
+            if self._frame_index >= len(STOP_TRANSITION_POSES):
+                self._show_idle()
+            else:
+                self._show_transition_frame(self._stop_pixmaps)
             return
 
         self._move_one_step()
         self._frame_index = (self._frame_index + 1) % len(TROT_POSES)
         self._run_frames_remaining -= 1
         if self._run_frames_remaining <= 0:
-            self._show_idle()
+            self._start_stopping()
         else:
             self._show_trot_frame()
 

@@ -1,0 +1,108 @@
+{
+  "name": "Mint Companion — Front Compact Sprawl Happy v1",
+  "canvas": [900, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "lie_front/body_front_compact_sprawl_sit_v1.png",
+      "x": 100,
+      "y": 325,
+      "width": 700,
+      "z": 10
+    },
+    {
+      "name": "ear_left",
+      "file": "ear_droop_left.png",
+      "x": 140,
+      "y": 212,
+      "width": 230,
+      "z": 20
+    },
+    {
+      "name": "ear_right",
+      "file": "ear_droop_left.png",
+      "x": 530,
+      "y": 212,
+      "width": 230,
+      "z": 20,
+      "mirror": true
+    },
+    {
+      "name": "head",
+      "file": "head_base.png",
+      "x": 220,
+      "y": 90,
+      "width": 460,
+      "z": 30
+    },
+    {
+      "name": "blush_left",
+      "file": "blush_left.png",
+      "x": 273,
+      "y": 458,
+      "width": 82,
+      "z": 35,
+      "opacity": 0.45
+    },
+    {
+      "name": "blush_right",
+      "file": "blush_left.png",
+      "x": 545,
+      "y": 458,
+      "width": 82,
+      "z": 35,
+      "mirror": true,
+      "opacity": 0.45
+    },
+    {
+      "name": "eye_left",
+      "file": "eye_normal_left.png",
+      "x": 295,
+      "y": 365,
+      "width": 110,
+      "z": 40
+    },
+    {
+      "name": "eye_right",
+      "file": "eye_normal_left.png",
+      "x": 495,
+      "y": 365,
+      "width": 110,
+      "z": 40,
+      "mirror": true
+    },
+    {
+      "name": "pupil_left",
+      "file": "pupil_left.png",
+      "x": 334,
+      "y": 387,
+      "width": 62,
+      "z": 50
+    },
+    {
+      "name": "pupil_right",
+      "file": "pupil_left.png",
+      "x": 504,
+      "y": 387,
+      "width": 62,
+      "z": 50,
+      "mirror": true
+    },
+    {
+      "name": "mouth",
+      "file": "expressions/mouth_happy_open.png",
+      "x": 412,
+      "y": 463,
+      "width": 76,
+      "z": 60
+    }
+  ],
+  "anchors": {
+    "ground_y": 830,
+    "head_pivot": [450, 452],
+    "eye_left_center": [350, 427],
+    "eye_right_center": [550, 427],
+    "mouth_center": [450, 490]
+  }
+}

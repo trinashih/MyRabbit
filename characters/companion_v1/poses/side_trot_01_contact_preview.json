@@ -7,7 +7,7 @@
       "name": "body",
       "file": "animations/side_trot/body_rig_trot_01.png",
       "x": 100,
-      "y": 0,
+      "y": 99,
       "width": 800,
       "z": 10
     },
@@ -15,7 +15,7 @@
       "name": "head",
       "file": "side_heads/neutral_medium_ear_color_warm_v8.png",
       "x": 55,
-      "y": 22,
+      "y": 121,
       "width": 504,
       "z": 30
     }
@@ -26,7 +26,7 @@
   },
   "anchors": {
     "ground_y": 830,
-    "head_binding": [55, 22, 504],
+    "head_binding": [55, 121, 504],
     "motion_phase": "front_reach_rear_push"
   }
 }

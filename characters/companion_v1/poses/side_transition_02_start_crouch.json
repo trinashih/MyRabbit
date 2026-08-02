@@ -1,0 +1,32 @@
+{
+  "name": "Mint Companion — Side Transition 02 Start Crouch",
+  "canvas": [900, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/side_transitions/body_02_start_crouch_aligned_v1.png",
+      "x": 0,
+      "y": 0,
+      "width": 900,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_color_warm_v8.png",
+      "x": 80,
+      "y": 105,
+      "width": 504,
+      "z": 30
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Bound side head for sit-to-trot transition"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [80, 105, 504],
+    "motion_phase": "start_crouch"
+  }
+}

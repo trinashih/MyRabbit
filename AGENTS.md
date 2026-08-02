@@ -88,11 +88,87 @@ When starting work, read this file first, then inspect the repository before pro
 - `desktop_pet/autonomous.py` is the first complete behavior loop: strict-side
   sitting idle, autonomous mirrored trotting, screen-edge turning, stopping
   back into idle, left-drag repositioning, and right-click close.
-- Sit-to-trot and trot-to-sit are currently direct pose switches. Transition
-  art has not been created and is the main visible limitation of this preview.
+- The owner approved the three new strict-side locomotion transition bodies:
+  rise/prepare, start crouch, and stop/brace. Sources and aligned transparent
+  assets live under
+  `assets/parts/companion_v1/animations/side_transitions/`; reproducible
+  alignment is implemented in `tools/build_side_transition_assets.py`.
+- `desktop_pet/autonomous.py` now plays sit → rise → start crouch → trot and
+  trot → stop brace → rise reversed → sit. Transition frames use 130 ms.
+- The approved seated pose, all three transitions, and all six trot frames
+  share the same visible foot ground line at `y=830`. The trot body and bound
+  head are both shifted downward by 99 px in pose JSON. Do not restore the old
+  `y≈731` trot placement; it visibly made the pet float.
+
+- The complete six-stage front-facing fall is owner-approved: support lost,
+  head-first fall, pre-impact tuck, first contact, maximum squash, and low
+  sprawled recovery. Final assets are recorded in `docs/ASSET_SPEC.md`.
+- The approved recovery frame is
+  `frame_06_recovery_crown_scale_v5_connected.png`. It has one large
+  three-leaf forehead crown and a separate round fluffy tail. Do not use the
+  earlier small-crown, leaf-tail, or duplicate-crown revisions.
+- `desktop_pet/front_fall_preview.py` plays the sequence across the full screen
+  height and lands at the desktop bottom. `tools/build_front_fall_preview.py`
+  generates the corresponding GIF preview.
+- The fall artwork uses border-connected chroma removal through
+  `tools/remove_connected_chroma.py`; broad global color-key removal made the
+  pink cheeks and paw pads transparent and must not be used for these frames.
+- The rear-facing vertical jump is owner-approved. It uses five new stages
+  under `assets/parts/companion_v1/animations/rear_jump/` and recovers into the
+  existing approved `rear_straight_v1.png`. Final filenames and constraints
+  are recorded in `docs/ASSET_SPEC.md`.
+- Rear jumping is screen-space vertical motion: keep the apparent character
+  area constant and move the sprite only along the y-axis. The approved
+  airborne frame is `frame_03_vertical_airborne_v2_connected.png`, with the
+  takeoff-size body and long ears swept upward. Do not restore the earlier
+  shrinking, wing-ear frame; it looked like the pet jumped into the monitor.
+- `desktop_pet/rear_jump_preview.py` is the accepted transparent desktop
+  preview; `tools/build_rear_jump_preview.py` builds the GIF comparison.
+- The owner prefers the new fall artwork's full round front belly over the
+  older modular front `body.png`, whose middle is comparatively narrow. This
+  preference is recorded in `docs/ASSET_SPEC.md`. All modular front
+  expressions share `body.png`, so a future revision can correct them
+  together. Do not redraw the already-round prop-holding body for this issue.
+- The revised strict-side lying pose is owner-approved as a usable starting
+  point. Its body is
+  `side_full/body_side_lie_compact_chubby_v6.png`; the assembled pose is
+  `characters/companion_v1/poses/side_full_lie_neutral_short_v1.json`.
+  It uses a 900x900 safety canvas so the complete tail is retained. Keep its
+  compact torso length and substantial chest, belly, rump, and leg volume.
+  Do not restore the earlier thin/tiny compositions or the 800px canvas that
+  clipped the tail.
+- The front-facing compact sleeping pose is owner-approved:
+  `characters/companion_v1/poses/lie_front_sleeping_compact_v1.json`, using
+  `lie_front/body_lie_front_compact_chubby_v1.png`. It has two forward paws,
+  a short broad low body, ground-level outer hind-leg tufts, a separate tail,
+  and the reusable modular face with sleeping bowl eyes. The final head,
+  expression, and ear group is intentionally lowered so the chin rests on the
+  paws; preserve the current JSON coordinates.
+- `front_compact_sprawl_happy_v1.json` and its extra-fat front sprawl body are
+  retained only as an experiment. The owner found that version too fat. Do
+  not treat it as approved or use it in animation without a new review.
+- The three-quarter relaxed sleeping pose is owner-approved:
+  `characters/companion_v1/poses/lie_three_quarter_sleeping_v1.json`. It uses
+  `lie_three_quarter/body_lie_three_quarter_compact_v2.png` with the long-ear
+  `heads_v1/sleeping_bowl.png` head. This is a normal-neck-height sleeping
+  pose, not the front chin-on-paws pose. Preserve the current body/head sizes
+  and coordinates; the mouth is aligned above the gap between both front
+  paws.
+- Seven long-ear low three-quarter head candidates now exist under
+  `assets/parts/companion_v1/lie_three_quarter/heads_v1/`: sleeping bowl,
+  sleepy half-open, awake sweet, frightened, delighted open-mouth, wink/pass,
+  and puzzled. Only the sleeping-bowl head is currently approved in an
+  assembled pose.
+- `characters/companion_v1/poses/lie_three_quarter_deep_sleep_v1.json` is also
+  owner-approved. It shares the relaxed sleeping body's final dimensions and
+  moves the same sleeping head down exactly 80px to `(150, 265)`. Preserve
+  both sleep variants: normal-neck relaxed sleep and lowered-head deep sleep.
 
 ## Next Step
-Review the autonomous sit/trot loop at normal desktop speed. If its movement
-is accepted, create short sit-to-trot and trot-to-sit transition frames before
-adding more autonomous states. Do not recalibrate the approved seated pose or
-small-trot rig without a named visual defect.
+Continue art production before adding behavior code. Core side, front-fall,
+and rear vertical-jump motion now exist. The next roadmap phase is platform
+life: lying awake, sleeping, climbing from below, jumping down, and surprised
+loss of support. Separately, the old modular front `body.png` remains the
+primary round-belly mismatch; all front expressions can be fixed together by
+revising that shared body later. Do not recalibrate approved locomotion,
+ground lines, or fall/jump sequences without a named visual defect.

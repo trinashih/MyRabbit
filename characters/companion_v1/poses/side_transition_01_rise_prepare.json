@@ -1,0 +1,32 @@
+{
+  "name": "Mint Companion — Side Transition 01 Rise Prepare",
+  "canvas": [900, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/side_transitions/body_01_rise_prepare_aligned_v1.png",
+      "x": 0,
+      "y": 0,
+      "width": 900,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral_medium_ear_color_warm_v8.png",
+      "x": 110,
+      "y": 90,
+      "width": 504,
+      "z": 30
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Bound side head for sit-to-trot transition"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [110, 90, 504],
+    "motion_phase": "rise_prepare"
+  }
+}

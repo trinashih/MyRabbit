@@ -145,6 +145,152 @@ prop. Keep the prop below the hands and above the full head/body layers.
 These placements are provisionally accepted. Do not normalize them back to one
 shared coordinate set without a new visual review.
 
+## Front Belly Proportion
+
+The owner prefers the fuller, rounder belly introduced by the first
+front-facing fall candidates under
+`assets/parts/companion_v1/animations/front_fall/`. Use that silhouette as the
+reference for future front-facing body art:
+
+- keep continuous volume from the chest through the lower abdomen;
+- keep the lower belly broad and visibly round between the hind paws;
+- avoid the narrow, tapered middle of the older modular `body.png`;
+- retain the character's short, soft, heavy-looking proportions.
+
+The existing modular front expressions all reuse `body.png`. If the old front
+belly is revised, replace or version that shared body once rather than
+redrawing every expression. The three-quarter prop-holding body already has an
+acceptable round belly and should not be regenerated for this reason alone.
+
+## Approved Front Fall and Impact
+
+The approved six-stage front-facing fall sequence lives under:
+`assets/parts/companion_v1/animations/front_fall/`.
+
+Final transparent animation assets:
+
+- `frame_01_support_lost_v2_connected.png`
+- `frame_02_headfirst_fall_v2_connected.png`
+- `frame_03_preimpact_tuck_v2_connected.png`
+- `frame_04_first_contact_v2_connected.png`
+- `frame_05_max_squash_v2_connected.png`
+- `frame_06_recovery_crown_scale_v5_connected.png`
+
+The motion is support loss, head-first fall, pre-impact tuck, first contact,
+maximum squash, and low sprawled recovery. The final recovery frame must retain
+one large three-leaf crown on the forehead and one separate round fluffy tail
+behind the torso. Do not substitute earlier recovery revisions with a small
+forehead crown, leaf-shaped tail, or duplicated crown.
+
+The magenta sources require border-connected chroma removal. Global color
+distance removal damaged the pink cheeks and paw pads, so approved previews use
+`tools/remove_connected_chroma.py`. The desktop preview is
+`desktop_pet/front_fall_preview.py`; the GIF builder is
+`tools/build_front_fall_preview.py`.
+
+## Approved Rear Vertical Jump
+
+The approved rear-facing vertical jump assets live under:
+`assets/parts/companion_v1/animations/rear_jump/`.
+
+Final motion assets:
+
+- `frame_01_anticipation_v1_connected.png`
+- `frame_02_takeoff_v1_connected.png`
+- `frame_03_vertical_airborne_v2_connected.png`
+- `frame_04_descent_tuck_v1_connected.png`
+- `frame_05_compressed_landing_v1_connected.png`
+
+Recovery uses the existing approved
+`assets/parts/companion_v1/rear/rear_straight_v1.png`.
+
+This is a vertical screen-space jump, not a jump away into depth. Preserve the
+character's apparent area from takeoff through the airborne frame. Code moves
+the sprite upward and downward; it must not scale the character smaller at the
+apex. The approved third frame keeps the takeoff body's visual size and changes
+the motion primarily by sweeping both long ears upward.
+
+The first generated airborne extension with wide wing-like ears and shrinking
+perspective is not approved. Desktop playback is
+`desktop_pet/rear_jump_preview.py`; the GIF builder is
+`tools/build_rear_jump_preview.py`.
+
+## Approved Strict-Side Compact Lying Pose
+
+The approved compact, chubby strict-side lying body is:
+
+- `assets/parts/companion_v1/side_full/body_side_lie_compact_chubby_v6.png`
+
+The assembled neutral pose is:
+
+- `characters/companion_v1/poses/side_full_lie_neutral_short_v1.json`
+
+Use its 900x900 canvas and `ground_y: 830`. The wider canvas is intentional:
+the earlier 800px composition clipped the right side of the fluffy tail.
+Preserve the shortened chest-to-rump length while retaining the substantial
+chest depth, rounded low belly, thick folded legs, full rump, and ground-level
+hind-thigh fur. Earlier `short_v3`, `short_v4`, and compact `v5` experiments
+are not approved for animation because their assembled body looked too small
+or thin beside the approved locomotion cycle.
+
+## Approved Front Compact Sleeping Pose
+
+The approved headless body is:
+
+- `assets/parts/companion_v1/lie_front/body_lie_front_compact_chubby_v1.png`
+
+The approved assembled sleeping pose is:
+
+- `characters/companion_v1/poses/lie_front_sleeping_compact_v1.json`
+
+It uses a 900x900 canvas with `ground_y: 830`. The body is a low, short,
+front-facing slight-three-quarter rest with both cream paws forward. Small
+outer hind-leg tufts sit near the ground, and the tail remains a separate
+layer behind the body.
+
+The reusable `head_base.png`, separate lying ears, blush, mirrored
+`eye_closed_sleeping_bowl_left.png`, and closed mouth remain modular. The
+current head/face/ear coordinates are the visually approved chin-on-paws
+placement after incremental downward alignment; do not reset them to the
+earlier floating-head positions.
+
+`front_compact_sprawl_happy_v1.json` and
+`lie_front/body_front_compact_sprawl_sit_v1.png` are provisional experiments,
+not approved assets. They were considered cute but too fat for the current
+character proportions.
+
+## Approved Three-Quarter Relaxed Sleeping Pose
+
+The approved assembled relaxed sleeping pose is:
+
+- `characters/companion_v1/poses/lie_three_quarter_sleeping_v1.json`
+
+It uses:
+
+- `assets/parts/companion_v1/lie_three_quarter/body_lie_three_quarter_compact_v2.png`
+- `assets/parts/companion_v1/lie_three_quarter/heads_v1/sleeping_bowl.png`
+
+This pose is intentionally different from the approved front chin-on-paws
+sleeping pose. The head remains attached at a normal neck height while the
+body lies down with closed sleeping-bowl eyes; do not lower the head until its
+chin rests directly on the paws. The current approved composition uses a
+1000x900 canvas, body at `(171, 332)` with width `735`, and head at
+`(150, 185)` with width `600`. The mouth is aligned over the gap between the
+two front paws. The tail remains a separate layer behind the body.
+
+The other heads under `lie_three_quarter/heads_v1/` are reusable candidates
+for lying-awake expressions. They share the long-ear mother silhouette but
+have not all been individually approved in assembled desktop poses.
+
+The approved deep-sleep variation is:
+
+- `characters/companion_v1/poses/lie_three_quarter_deep_sleep_v1.json`
+
+It keeps the same body, tail, scale, and horizontal head alignment as the
+relaxed sleeping pose, but lowers the sleeping head by exactly 80px to
+`(150, 265)`. This is the chin-lowered deep-sleep state. Do not replace the
+normal-neck relaxed sleeping pose with it; both are intentionally retained.
+
 ## Naming
 
 - Version generated revisions with `_v1`, `_v2`, and so on.

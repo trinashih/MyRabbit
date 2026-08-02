@@ -1,0 +1,39 @@
+{
+  "name": "Mint Companion — Three-Quarter Deep Sleep v1",
+  "canvas": [1000, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "tail",
+      "file": "lie_side/tail_lie_side.png",
+      "x": 825,
+      "y": 650,
+      "width": 120,
+      "z": 5
+    },
+    {
+      "name": "body",
+      "file": "lie_three_quarter/body_lie_three_quarter_compact_v2.png",
+      "x": 171,
+      "y": 332,
+      "width": 735,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "lie_three_quarter/heads_v1/sleeping_bowl.png",
+      "x": 150,
+      "y": 265,
+      "width": 600,
+      "z": 30
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Deep sleeping three-quarter expression"
+  },
+  "anchors": {
+    "ground_y": 841,
+    "head_binding": [150, 265, 600]
+  }
+}

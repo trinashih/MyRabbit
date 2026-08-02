@@ -1,0 +1,103 @@
+{
+  "name": "Mint Companion — Front Lie Sleeping Compact v1",
+  "canvas": [900, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "tail",
+      "file": "lie_side/tail_lie_side.png",
+      "x": 735,
+      "y": 650,
+      "width": 105,
+      "z": 5
+    },
+    {
+      "name": "body",
+      "file": "lie_front/body_lie_front_compact_chubby_v1.png",
+      "x": 100,
+      "y": 384,
+      "width": 700,
+      "z": 10
+    },
+    {
+      "name": "ear_far",
+      "file": "lie_side/ear_far_lie_side.png",
+      "x": 185,
+      "y": 445,
+      "width": 180,
+      "z": 15,
+      "mirror": true
+    },
+    {
+      "name": "ear_near",
+      "file": "lie_side/ear_near_lie_side.png",
+      "x": 515,
+      "y": 445,
+      "width": 255,
+      "z": 25
+    },
+    {
+      "name": "head",
+      "file": "head_base.png",
+      "x": 255,
+      "y": 335,
+      "width": 390,
+      "z": 30
+    },
+    {
+      "name": "blush_left",
+      "file": "blush_left.png",
+      "x": 300,
+      "y": 647,
+      "width": 70,
+      "z": 35,
+      "opacity": 0.45
+    },
+    {
+      "name": "blush_right",
+      "file": "blush_left.png",
+      "x": 531,
+      "y": 647,
+      "width": 70,
+      "z": 35,
+      "mirror": true,
+      "opacity": 0.45
+    },
+    {
+      "name": "eye_left",
+      "file": "expressions/eye_closed_sleeping_bowl_left.png",
+      "x": 319,
+      "y": 594,
+      "width": 94,
+      "z": 40
+    },
+    {
+      "name": "eye_right",
+      "file": "expressions/eye_closed_sleeping_bowl_left.png",
+      "x": 487,
+      "y": 594,
+      "width": 94,
+      "z": 40,
+      "mirror": true
+    },
+    {
+      "name": "mouth",
+      "file": "mouth_closed.png",
+      "x": 411,
+      "y": 658,
+      "width": 78,
+      "z": 60
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Sleeping expression; open-eye variants may enable tracking"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_pivot": [450, 642],
+    "eye_left_center": [366, 608],
+    "eye_right_center": [534, 608],
+    "mouth_center": [450, 667]
+  }
+}
