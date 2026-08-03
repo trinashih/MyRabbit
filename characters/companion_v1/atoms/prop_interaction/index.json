@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "category": "generic_prop_seeking_pickup_putdown",
+  "parameters": {
+    "prop_id": "Required for O01-O11",
+    "prop_scale_policy": "Use one runtime prop instance and one scale through ground, pickup, holding, and put-down."
+  },
+  "hold_atom_by_prop": {
+    "envelope": "H02",
+    "coffee_mug": "H03",
+    "heart_pillow": "H04",
+    "christmas_bauble": "H05",
+    "christmas_bauble_pink": "H06",
+    "carrot": "H07"
+  },
+  "atoms": [
+    {"catalog_id": "O01", "id": "prop.notice", "label": {"zh_TW": "注意到道具", "en": "Notice a prop"}, "kind": "pose", "pose": "prop_pickup_01_notice_carrot_preview.json", "next": "O02"},
+    {"catalog_id": "O02", "id": "prop.look", "label": {"zh_TW": "看向道具", "en": "Look toward a prop"}, "kind": "modifier", "uses": "front_controls.pupil_head_tracking", "next": "O03"},
+    {"catalog_id": "O03", "id": "prop.decide_approach", "label": {"zh_TW": "決定接近道具", "en": "Decide to approach"}, "kind": "decision", "next": "O04"},
+    {"catalog_id": "O04", "id": "prop.approach", "label": {"zh_TW": "接近道具", "en": "Approach a prop"}, "kind": "delegated", "uses": ["M05", "M06"], "next": "O05"},
+    {"catalog_id": "O05", "id": "prop.inspect", "label": {"zh_TW": "停在旁邊觀察道具", "en": "Stop beside and inspect"}, "kind": "hold", "pose": "prop_pickup_01_notice_carrot_preview.json", "next": "O06"},
+    {"catalog_id": "O06", "id": "prop.reach", "label": {"zh_TW": "伸手拿道具", "en": "Reach toward a prop"}, "kind": "pose", "pose": "prop_pickup_02_reach_carrot_preview.json", "next": "O07"},
+    {"catalog_id": "O07", "id": "prop.lift", "label": {"zh_TW": "抬起道具", "en": "Lift a prop"}, "kind": "pose", "pose": "prop_pickup_03_lift_carrot_preview.json", "next": "O08"},
+    {"catalog_id": "O08", "id": "prop.enter_hold", "label": {"zh_TW": "進入對應抱持姿勢", "en": "Enter matching hold state"}, "kind": "delegated", "uses": "hold_atom_by_prop", "next": "O09"},
+    {"catalog_id": "O09", "id": "prop.carry", "label": {"zh_TW": "抱著道具移動", "en": "Carry with whole-body bounce"}, "kind": "motion_modifier", "uses": "holding_atom_translation_and_bounce"},
+    {"catalog_id": "O10", "id": "prop.lower", "label": {"zh_TW": "放低道具", "en": "Lower a prop"}, "kind": "reverse_pose", "pose": "prop_pickup_03_lift_carrot_preview.json", "next": "O11"},
+    {"catalog_id": "O11", "id": "prop.release", "label": {"zh_TW": "放下道具", "en": "Release or put down a prop"}, "kind": "reverse_pose", "pose": "prop_pickup_02_reach_carrot_preview.json", "next": "O12"},
+    {"catalog_id": "O12", "id": "prop.return_idle", "label": {"zh_TW": "道具互動後回到待機", "en": "Return to idle"}, "kind": "delegated", "uses": "H01_or_view_idle"}
+  ]
+}

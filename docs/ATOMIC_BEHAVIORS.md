@@ -266,21 +266,24 @@ These behaviors accept a prop identifier. They are not redrawn once per prop.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| O01 | Notice a prop | Art ready |
-| O02 | Look toward a prop | Composable |
-| O03 | Decide to approach a prop | Composable |
-| O04 | Approach a prop | Composable |
-| O05 | Stop beside and inspect a prop | Composable |
-| O06 | Reach toward a prop | Previewed |
-| O07 | Lift a prop | Previewed |
-| O08 | Transition into the matching hold state | Previewed |
-| O09 | Carry a prop with whole-body bounce | Composable |
-| O10 | Lower a prop | Previewed |
-| O11 | Release/put down a prop | Previewed |
-| O12 | Return from prop interaction to idle | Composable |
+| O01 | Notice a prop | 13/15 approved |
+| O02 | Look toward a prop | 13/15 approved |
+| O03 | Decide to approach a prop | 13/15 approved |
+| O04 | Approach a prop | 13/15 approved |
+| O05 | Stop beside and inspect a prop | 13/15 approved |
+| O06 | Reach toward a prop | 13/15 approved |
+| O07 | Lift a prop | 13/15 approved |
+| O08 | Transition into the matching hold state | 13/15 approved |
+| O09 | Carry a prop with whole-body bounce | 13/15 approved |
+| O10 | Lower a prop | 13/15 approved |
+| O11 | Release/put down a prop | 13/15 approved |
+| O12 | Return from prop interaction to idle | 13/15 approved |
 
 The prop must retain one scale from ground placement through pickup, holding,
-and put-down.
+and put-down. All six approved props reuse the same interaction skeleton and
+substitute their matching H02-H07 prop width. Grounded stages align the prop
+bottom to `y=880` on the 800x900 canvas, retaining 20px of safety padding so
+no prop is clipped.
 
 ## N. General desktop control atoms
 

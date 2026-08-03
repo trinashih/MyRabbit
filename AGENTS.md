@@ -340,6 +340,15 @@ When starting work, read this file first, then inspect the repository before pro
   palm-only overlays for the heart pillow, and the accepted carrot-specific
   offsets. Do not normalize these placements. The QA carousel supports
   left-button dragging and right-click close.
+- Atomic-behavior milestone 13/15 generic prop interaction is owner-approved.
+  Its O01-O12 registry is
+  `characters/companion_v1/atoms/prop_interaction/index.json`. One shared
+  notice/reach/lift/lower/release skeleton supports envelope, coffee mug,
+  heart pillow, both Christmas baubles, and carrot by substituting the
+  matching H02-H07 prop asset and width. Grounded stages align every prop
+  bottom to `y=880` on the 800x900 canvas, leaving 20px of safety padding.
+  Do not return to center-based ground alignment; it clipped the lower edge of
+  taller props.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate
