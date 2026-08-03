@@ -1,0 +1,11 @@
+{
+  "id": "front_fall.recover_to_idle",
+  "catalog_id": "D06",
+  "label": {"zh_TW": "從低趴恢復至一般待機", "en": "Recover from low sprawl to normal idle"},
+  "frames": [{"file": "frame_06_recovery_crown_scale_v5_connected.png", "duration_ms": 650, "fall_progress": 1.0}],
+  "runtime": {
+    "loop": false,
+    "next": "front.sit.neutral",
+    "policy": "Hold the approved recovery art, then let the state machine select the approved front idle pose."
+  }
+}

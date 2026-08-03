@@ -1,0 +1,10 @@
+{
+  "id": "front_fall.impact_squash",
+  "catalog_id": "D03",
+  "label": {"zh_TW": "正面撞地與最大壓扁", "en": "Front impact and maximum squash"},
+  "frames": [
+    {"file": "frame_04_first_contact_v2_connected.png", "duration_ms": 105, "fall_progress": 1.0},
+    {"file": "frame_05_max_squash_v2_connected.png", "duration_ms": 230, "fall_progress": 1.0}
+  ],
+  "runtime": {"loop": false, "next": "D04"}
+}

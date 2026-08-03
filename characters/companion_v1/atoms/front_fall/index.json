@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "category": "front_falling_and_landing",
+  "atoms": [
+    "d01_support_lost.json",
+    "d02_free_fall.json",
+    "d03_impact_squash.json",
+    "d04_low_recovery.json",
+    "d05_complete_fall.json",
+    "d06_recover_to_idle.json"
+  ]
+}

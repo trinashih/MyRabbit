@@ -1,0 +1,14 @@
+{
+  "id": "front_fall.complete",
+  "catalog_id": "D05",
+  "label": {"zh_TW": "完整正面墜落至恢復", "en": "Complete front fall-to-recovery"},
+  "frames": [
+    {"file": "frame_01_support_lost_v2_connected.png", "duration_ms": 420, "fall_progress": 0.0},
+    {"file": "frame_02_headfirst_fall_v2_connected.png", "duration_ms": 145, "fall_progress": 0.3},
+    {"file": "frame_03_preimpact_tuck_v2_connected.png", "duration_ms": 125, "fall_progress": 0.72},
+    {"file": "frame_04_first_contact_v2_connected.png", "duration_ms": 105, "fall_progress": 1.0},
+    {"file": "frame_05_max_squash_v2_connected.png", "duration_ms": 230, "fall_progress": 1.0},
+    {"file": "frame_06_recovery_crown_scale_v5_connected.png", "duration_ms": 1050, "fall_progress": 1.0}
+  ],
+  "runtime": {"loop": false, "next": "D06"}
+}

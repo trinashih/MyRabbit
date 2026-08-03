@@ -1,0 +1,10 @@
+{
+  "id": "front_fall.free_fall",
+  "catalog_id": "D02",
+  "label": {"zh_TW": "正面持續自由下墜", "en": "Continue free fall"},
+  "frames": [
+    {"file": "frame_02_headfirst_fall_v2_connected.png", "duration_ms": 145, "fall_progress": 0.3},
+    {"file": "frame_03_preimpact_tuck_v2_connected.png", "duration_ms": 125, "fall_progress": 0.72}
+  ],
+  "runtime": {"loop": true, "next": "D03"}
+}

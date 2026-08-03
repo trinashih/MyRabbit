@@ -1,0 +1,7 @@
+{
+  "id": "front_fall.support_lost",
+  "catalog_id": "D01",
+  "label": {"zh_TW": "正面失去支撐開始下墜", "en": "Lose support and start falling"},
+  "frames": [{"file": "frame_01_support_lost_v2_connected.png", "duration_ms": 420, "fall_progress": 0.0}],
+  "runtime": {"loop": false, "next": "D02"}
+}

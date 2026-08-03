@@ -300,6 +300,14 @@ When starting work, read this file first, then inspect the repository before pro
   The same four strict-side heads used by 6/15 are valid orthogonal expression
   modifiers, with their original per-frame head rotations and mandatory neck
   overlay preserved.
+- Atomic-behavior milestone 8/15 front falling and landing is owner-approved.
+  Its D01-D06 registry is
+  `characters/companion_v1/atoms/front_fall/index.json`. D01-D04 expose the
+  approved sequence phases, D05 is the complete six-frame fall, and D06 holds
+  the approved low recovery before returning control to
+  `front.sit.neutral`. The current desktop preview looks somewhat large; this
+  is a runtime display-scale calibration issue for later integration. Preserve
+  the full-resolution source frames and do not resize or regenerate them.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate

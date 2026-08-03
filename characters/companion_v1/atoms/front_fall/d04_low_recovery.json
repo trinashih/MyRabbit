@@ -1,0 +1,7 @@
+{
+  "id": "front_fall.low_recovery",
+  "catalog_id": "D04",
+  "label": {"zh_TW": "低趴恢復", "en": "Recover into low sprawl"},
+  "frames": [{"file": "frame_06_recovery_crown_scale_v5_connected.png", "duration_ms": 1050, "fall_progress": 1.0}],
+  "runtime": {"loop": false, "next": "D06"}
+}

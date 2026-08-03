@@ -161,12 +161,17 @@ atomic IDs.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| D01 | Lose support/start falling, front view | Previewed |
-| D02 | Continue free fall, front view | Previewed |
-| D03 | Front impact and maximum squash | Previewed |
-| D04 | Front recovery to low sprawl | Previewed |
-| D05 | Complete front fall-to-recovery sequence | Previewed |
-| D06 | Recover from low sprawl to normal idle | Composable |
+| D01 | Lose support/start falling, front view | 8/15 approved |
+| D02 | Continue free fall, front view | 8/15 approved |
+| D03 | Front impact and maximum squash | 8/15 approved |
+| D04 | Front recovery to low sprawl | 8/15 approved |
+| D05 | Complete front fall-to-recovery sequence | 8/15 approved |
+| D06 | Recover from low sprawl to normal idle | 8/15 approved |
+
+The approved source artwork remains at full resolution. The desktop preview
+currently appears somewhat large; calibrate only its runtime display scale
+beside other integrated poses. Do not resize or regenerate the source frames
+for this observation.
 
 ## I. Rear vertical movement
 
