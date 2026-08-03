@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "category": "ear_grabbing",
+  "exclusions": ["body_grab", "tail_grab"],
+  "physics": {
+    "model": "mouse_driven_inverted_pendulum",
+    "release_next": "D01",
+    "angle_limit_degrees": 78,
+    "implementation": "desktop_pet.ear_grab_preview"
+  },
+  "atoms": [
+    {"catalog_id": "G01", "id": "ear_grab.left.enter", "label": {"zh_TW": "抓住左耳進入懸掛", "en": "Grab left ear and enter hanging pose"}, "pose": "ear_grab_left_angry_squeezed_preview.json", "side": "left", "anchor": [427, 72], "mode": "enter"},
+    {"catalog_id": "G02", "id": "ear_grab.left.swing", "label": {"zh_TW": "抓住左耳搖擺", "en": "Swing while held by left ear"}, "pose": "ear_grab_left_angry_squeezed_preview.json", "side": "left", "anchor": [427, 72], "mode": "pendulum"},
+    {"catalog_id": "G03", "id": "ear_grab.left.release", "label": {"zh_TW": "放開左耳進入墜落", "en": "Release left ear into front fall"}, "pose": "ear_grab_left_angry_squeezed_preview.json", "side": "left", "anchor": [427, 72], "mode": "release", "next": "D01"},
+    {"catalog_id": "G04", "id": "ear_grab.right.enter", "label": {"zh_TW": "抓住右耳進入懸掛", "en": "Grab right ear and enter hanging pose"}, "pose": "ear_grab_right_angry_squeezed_preview.json", "side": "right", "anchor": [673, 72], "mode": "enter"},
+    {"catalog_id": "G05", "id": "ear_grab.right.swing", "label": {"zh_TW": "抓住右耳搖擺", "en": "Swing while held by right ear"}, "pose": "ear_grab_right_angry_squeezed_preview.json", "side": "right", "anchor": [673, 72], "mode": "pendulum"},
+    {"catalog_id": "G06", "id": "ear_grab.right.release", "label": {"zh_TW": "放開右耳進入墜落", "en": "Release right ear into front fall"}, "pose": "ear_grab_right_angry_squeezed_preview.json", "side": "right", "anchor": [673, 72], "mode": "release", "next": "D01"},
+    {"catalog_id": "G07", "id": "ear_grab.expression.left_angry", "label": {"zh_TW": "左耳懸掛生氣擠眼", "en": "Left-ear angry squeezed expression"}, "pose": "ear_grab_left_angry_squeezed_preview.json", "side": "left", "anchor": [427, 72], "mode": "expression"},
+    {"catalog_id": "G08", "id": "ear_grab.expression.right_angry", "label": {"zh_TW": "右耳懸掛生氣擠眼", "en": "Right-ear angry squeezed expression"}, "pose": "ear_grab_right_angry_squeezed_preview.json", "side": "right", "anchor": [673, 72], "mode": "expression"},
+    {"catalog_id": "G09", "id": "ear_grab.expression.neutral", "label": {"zh_TW": "懸掛普通無奈表情", "en": "Neutral or resigned hanging expression"}, "pose": "ear_grab_left_ear_up_preview.json", "side": "either", "anchor": [427, 72], "mode": "expression", "mirror_for_right": true}
+  ]
+}

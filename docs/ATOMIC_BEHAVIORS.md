@@ -223,17 +223,22 @@ independently.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| G01 | Grab left ear and enter hanging pose | Previewed |
-| G02 | Swing while held by left ear | Previewed |
-| G03 | Release left ear into front fall | Previewed |
-| G04 | Grab right ear and enter hanging pose | Art ready |
-| G05 | Swing while held by right ear | Composable |
-| G06 | Release right ear into front fall | Composable |
-| G07 | Left-ear angry squeezed expression while hanging | Previewed |
-| G08 | Right-ear angry squeezed expression while hanging | Art ready |
-| G09 | Neutral/resigned expression while hanging | Art ready |
+| G01 | Grab left ear and enter hanging pose | 11/15 approved |
+| G02 | Swing while held by left ear | 11/15 approved |
+| G03 | Release left ear into front fall | 11/15 approved |
+| G04 | Grab right ear and enter hanging pose | 11/15 approved |
+| G05 | Swing while held by right ear | 11/15 approved |
+| G06 | Release right ear into front fall | 11/15 approved |
+| G07 | Left-ear angry squeezed expression while hanging | 11/15 approved |
+| G08 | Right-ear angry squeezed expression while hanging | 11/15 approved |
+| G09 | Neutral/resigned expression while hanging | 11/15 approved |
 
 Body grabbing and tail grabbing are excluded.
+
+The locked grab anchors are `[427,72]` for the left ear and `[673,72]` for
+the mirrored right ear. Swinging is a mouse-driven inverted pendulum; releasing
+either ear hands control to D01. The hand-painted angry squeezed eyes remain
+the default, while the neutral/resigned face is an interchangeable expression.
 
 ## L. Props and holding
 

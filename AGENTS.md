@@ -326,6 +326,13 @@ When starting work, read this file first, then inspect the repository before pro
   never restore the rejected extra-long platform ears. The QA preview uses a
   fixed 0.42 coordinate scale across mixed safety canvases. White ledge guides
   are preview-only; production clips layers against the actual window edge.
+- Atomic-behavior milestone 11/15 ear grabbing is owner-approved. Its G01-G09
+  registry is `characters/companion_v1/atoms/ear_grab/index.json`. Left and
+  right anchors are locked at `[427,72]` and `[673,72]`; the right rig is a
+  strict mirror. Both sides use the mouse-driven inverted-pendulum model and
+  release into 8/15 D01. Angry squeezed eyes are the default interaction
+  expression and the neutral/resigned face remains selectable. Body grabbing
+  and tail grabbing remain explicitly excluded.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate
