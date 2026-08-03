@@ -308,6 +308,29 @@ C01-C10 may use any of the four approved strict-side heads: neutral,
 happy-closed, happy-open, or wow. Expression choice is an orthogonal modifier
 and does not multiply the control atom count.
 
+## O. Unified runtime integration (15/15)
+
+This is an engineering integration layer, not a fifteenth set of character
+art. It normalizes the first fourteen groups into one catalog, validates
+required transition routes, and applies global interruption priorities.
+
+The normalized catalog contains 128 callable atoms. This count includes
+explicit mirrored and placement-alias states but does not multiply head shake,
+blink, gaze, ear, or expression modifiers into artificial combinations.
+
+Required hand-offs include:
+
+- ear-grab release and platform support loss into `D01`;
+- the complete front fall and recovery route back to `F01`;
+- the generic prop lifecycle from `O01` through `O12`;
+- user dragging taking priority over autonomous actions;
+- non-interruptible collision frames completing before another behavior.
+
+`desktop_pet/unified_runtime_preview.py` is QA-only. Its fixed
+idle → movement → carrot → platform → fall sequence intentionally exercises
+cross-group rendering and state reporting; it is not a formal character story
+or an autonomous scheduling policy.
+
 ## Deliberately Excluded
 
 | ID | Behavior | Decision |

@@ -359,11 +359,19 @@ When starting work, read this file first, then inspect the repository before pro
   6/15 autonomous preview because it adds no new art. All four approved
   strict-side heads (neutral, happy-closed, happy-open, and wow) are compatible
   expression modifiers and must not be counted as new control behaviors.
+- Milestone 15/15 is the unified engineering runtime, not another art group.
+  `desktop_pet/behavior_catalog.py` normalizes the first fourteen groups into
+  128 callable atoms, while `desktop_pet/behavior_state_machine.py` enforces
+  required routes and global interrupt priorities. The mixed sequence in
+  `desktop_pet/unified_runtime_preview.py` is a QA path only; do not treat its
+  arbitrary idle/movement/carrot/platform/fall order as intended autonomous
+  behavior or character storytelling.
 
 ## Next Step
-Begin behavior integration using the existing art inventory. First consolidate
-autonomous locomotion, platform states, fall/recovery, ear grabbing, and
-generic prop seeking/pickup into one state machine. Do not produce more art
+Replace the QA-only fixed sequence with an event-driven scheduler over the
+unified state machine. Integrate actual window/platform discovery and
+multi-monitor destinations, then calibrate one runtime display scale per
+approved group without resizing source art. Do not produce more art
 speculatively; return to art only for a named defect visible during desktop
 playback. The old modular front `body.png` remains a known round-belly mismatch
 and may be revised later as one shared-body correction.

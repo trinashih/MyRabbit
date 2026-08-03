@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "category": "unified_runtime",
+  "initial_atom": "F01",
+  "fallback_atom": "F01",
+  "groups": [
+    "front",
+    "side_sit",
+    "three_quarter",
+    "rear",
+    "resting",
+    "ground",
+    "side_jump",
+    "front_fall",
+    "rear_vertical",
+    "platform",
+    "ear_grab",
+    "holding",
+    "prop_interaction",
+    "desktop_control"
+  ],
+  "interrupt_priorities": {
+    "idle_scheduler": 10,
+    "autonomous_behavior": 20,
+    "prop_interaction": 30,
+    "platform_motion": 40,
+    "support_lost": 90,
+    "user_input": 100
+  },
+  "required_routes": {
+    "G03": ["D01"],
+    "G06": ["D01"],
+    "P17": ["D01"],
+    "D01": ["D02"],
+    "D02": ["D03"],
+    "D03": ["D04"],
+    "D04": ["D06"],
+    "D05": ["D06"],
+    "D06": ["F01"],
+    "O01": ["O02"],
+    "O02": ["O03"],
+    "O03": ["O04"],
+    "O04": ["O05"],
+    "O05": ["O06"],
+    "O06": ["O07"],
+    "O07": ["O08"],
+    "O09": ["O10"],
+    "O10": ["O11"],
+    "O11": ["O12"],
+    "O12": ["F01", "H01"]
+  }
+}
