@@ -316,6 +316,16 @@ When starting work, read this file first, then inspect the repository before pro
   `rear_straight_v1.png`. The desktop preview may be too large relative to
   other groups; later adjust one runtime scale for the whole group while
   preserving every source image and the approved per-frame size relationship.
+- Atomic-behavior milestone 10/15 platform climb and peeking is owner-approved.
+  Its unique visual/runtime registry is
+  `characters/companion_v1/atoms/platform/index.json` and contains P01-P11
+  plus P17. P12-P16 are deliberately excluded from that registry because they
+  merely reuse the approved 5/15 lying/sleeping atoms with a runtime platform
+  anchor. P01 and P07 must use
+  `frame_01_old_ears_half_hidden_v1.png`, the approved short upright-ear crop;
+  never restore the rejected extra-long platform ears. The QA preview uses a
+  fixed 0.42 coordinate scale across mixed safety canvases. White ledge guides
+  are preview-only; production clips layers against the actual window edge.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate

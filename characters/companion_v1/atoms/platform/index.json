@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "category": "window_platform_climb_and_life",
+  "render_policy": {
+    "window_geometry": "runtime",
+    "preview_ledge_parts": ["ledge_guide"],
+    "production_rule": "Remove preview ledge guides and clip behind-window layers against the real window edge."
+  },
+  "atoms": [
+    {"catalog_id": "P01", "id": "platform.climb.ears_paws", "label": {"zh_TW": "耳朵與手從視窗下方出現", "en": "Ears and paws appear"}, "poses": ["platform_climb_01_ears_paws_preview.json"], "next": "P02"},
+    {"catalog_id": "P02", "id": "platform.climb.partial_eyes", "label": {"zh_TW": "局部頭部與眼睛出現", "en": "Partial head and eyes appear"}, "poses": ["platform_climb_02_head_eyes_preview.json"], "next": "P03"},
+    {"catalog_id": "P03", "id": "platform.climb.full_eyes", "label": {"zh_TW": "橫耳完整露眼探頭", "en": "Full eyes with horizontal ears"}, "poses": ["platform_climb_03_full_eyes_preview.json"], "next": "P04"},
+    {"catalog_id": "P04", "id": "platform.climb.chin_chest", "label": {"zh_TW": "下巴與胸口探出", "en": "Chin and chest emerge"}, "poses": ["platform_climb_04_chin_chest_preview.json"], "next": "P05"},
+    {"catalog_id": "P05", "id": "platform.climb.front_sit", "label": {"zh_TW": "完成攀爬並坐上平台", "en": "Complete climb into front sit"}, "poses": ["platform_climb_05_front_sit_preview.json"], "next": "P11"},
+    {"catalog_id": "P06", "id": "platform.climb.reverse_hide", "label": {"zh_TW": "反向爬下並藏回視窗後", "en": "Reverse climb and hide"}, "poses": ["platform_climb_05_front_sit_preview.json", "platform_climb_04_chin_chest_preview.json", "platform_climb_03_full_eyes_preview.json", "platform_climb_02_head_eyes_preview.json", "platform_climb_01_ears_paws_preview.json"], "next": "hidden"},
+    {"catalog_id": "P07", "id": "platform.hold.ears", "label": {"zh_TW": "只露耳朵與手停留", "en": "Hold ears-only peek"}, "poses": ["platform_climb_01_ears_paws_preview.json"], "hold": true},
+    {"catalog_id": "P08", "id": "platform.hold.partial_eyes", "label": {"zh_TW": "局部露眼停留", "en": "Hold eyes-only peek"}, "poses": ["platform_climb_02_head_eyes_preview.json"], "hold": true},
+    {"catalog_id": "P09", "id": "platform.hold.full_eyes", "label": {"zh_TW": "橫耳完整露眼停留", "en": "Hold full-eye horizontal-ear peek"}, "poses": ["platform_climb_03_full_eyes_preview.json"], "hold": true},
+    {"catalog_id": "P10", "id": "platform.hold.chin_chest", "label": {"zh_TW": "下巴胸口探出觀察", "en": "Hold chin-and-chest watch"}, "poses": ["platform_climb_04_chin_chest_preview.json"], "hold": true},
+    {"catalog_id": "P11", "id": "platform.idle.front_sit", "label": {"zh_TW": "平台正面坐姿待機", "en": "Platform front sit idle"}, "poses": ["platform_climb_05_front_sit_preview.json"], "hold": true},
+    {"catalog_id": "P17", "id": "platform.support_disappears", "label": {"zh_TW": "平台支撐突然消失", "en": "Platform support disappears"}, "poses": ["platform_climb_05_front_sit_preview.json"], "event": "support_lost", "next": "D01"}
+  ],
+  "placement_aliases": {
+    "P12-P16": "Use the already-approved 5/15 lying and sleeping atoms with a runtime platform anchor. They are not additional visual atoms in 10/15."
+  }
+}

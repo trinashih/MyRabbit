@@ -191,26 +191,33 @@ without resizing or regenerating individual source frames.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| P01 | Ears and paws appear from below | Art ready |
-| P02 | Partial head/eyes appear from below | Art ready |
-| P03 | Full eyes peek with horizontal ears | Art ready |
-| P04 | Chin and chest emerge with relaxed ears | Art ready |
-| P05 | Complete climb into front platform sit | Art ready |
-| P06 | Reverse climb and hide below platform | Composable |
-| P07 | Hold ears-only peek | Art ready |
-| P08 | Hold eyes-only peek | Art ready |
-| P09 | Hold full-eye horizontal-ear peek | Art ready |
-| P10 | Hold chin-and-chest watch pose | Art ready |
-| P11 | Platform front sit idle | Art ready |
-| P12 | Platform side lie awake | Composable |
-| P13 | Platform side sleep | Composable |
-| P14 | Platform front compact sleep | Composable |
-| P15 | Platform three-quarter relaxed sleep | Composable |
-| P16 | Platform three-quarter deep sleep | Composable |
-| P17 | Platform support disappears | Composable |
+| P01 | Ears and paws appear from below | 10/15 approved |
+| P02 | Partial head/eyes appear from below | 10/15 approved |
+| P03 | Full eyes peek with horizontal ears | 10/15 approved |
+| P04 | Chin and chest emerge with relaxed ears | 10/15 approved |
+| P05 | Complete climb into front platform sit | 10/15 approved |
+| P06 | Reverse climb and hide below platform | 10/15 approved |
+| P07 | Hold ears-only peek | 10/15 approved |
+| P08 | Hold eyes-only peek | 10/15 approved |
+| P09 | Hold full-eye horizontal-ear peek | 10/15 approved |
+| P10 | Hold chin-and-chest watch pose | 10/15 approved |
+| P11 | Platform front sit idle | 10/15 approved |
+| P12 | Platform side lie awake | 5/15 atom + platform anchor |
+| P13 | Platform side sleep | 5/15 atom + platform anchor |
+| P14 | Platform front compact sleep | 5/15 atom + platform anchor |
+| P15 | Platform three-quarter relaxed sleep | 5/15 atom + platform anchor |
+| P16 | Platform three-quarter deep sleep | 5/15 atom + platform anchor |
+| P17 | Platform support disappears | 10/15 approved |
 
 Window geometry and clipping are renderer responsibilities. No window frame is
 baked into character art.
+
+P12-P16 are not duplicated visual atoms in the 10/15 registry. They reuse the
+approved 5/15 lying/sleeping states and receive a platform anchor at runtime.
+The approved P01/P07 art uses
+`frame_01_old_ears_half_hidden_v1.png`; the 10/15 comparison preview uses one
+fixed 0.42 coordinate scale so that the small ears/paws crop is never enlarged
+independently.
 
 ## K. Ear grabbing
 
