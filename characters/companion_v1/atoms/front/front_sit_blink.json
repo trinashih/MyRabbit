@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "front.sit.blink",
+  "type": "transient_expression",
+  "view": "front",
+  "pose": "sit",
+  "expression": "blink",
+  "label": {"en": "Blink", "zh_TW": "眨眼瞬間"},
+  "render": {"base_preset": "../../presets/neutral.json", "eye_state": "closed"},
+  "allows": ["ear_state", "head_motion"],
+  "default_duration_ms": 120
+}

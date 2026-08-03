@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "front.sit.happy_closed",
+  "type": "expression",
+  "view": "front",
+  "pose": "sit",
+  "expression": "happy_closed",
+  "label": {"en": "Happy Closed Eyes", "zh_TW": "開心閉眼"},
+  "render": {"preset": "../../presets/happy_closed_eyes.json"},
+  "allows": ["ear_state", "head_motion"]
+}

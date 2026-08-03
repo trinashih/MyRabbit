@@ -1,0 +1,293 @@
+# Companion Atomic Behavior Catalog
+
+This document is the implementation checklist for the desktop-pet state
+machine. An atomic behavior is the smallest independently callable state or
+clip that can start, update, finish, and report its result.
+
+Individual animation frames are not separate behaviors. A six-frame trot is
+one behavior. Different expressions, views, and travel directions are separate
+behaviors when they have a distinct approved visual result.
+
+## Status
+
+- **Previewed**: a desktop preview already demonstrates the behavior.
+- **Art ready**: required art exists, but the behavior is not yet connected to
+  the unified runtime.
+- **Composable**: no new art is expected; implementation uses existing layers,
+  mirroring, clipping, rotation, movement, or expression swaps.
+- **Excluded**: deliberately outside the project scope.
+
+## A. Front-facing idle and expressions
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| F01 | Front sit, neutral | Art ready |
+| F02 | Front sit, happy open mouth | Art ready |
+| F03 | Front sit, wow round mouth | Art ready |
+| F04 | Front sit, happy closed eyes | Art ready |
+| F05 | Front sit, smiling closed eyes | Art ready |
+| F06 | Front sit, sleeping closed eyes | Art ready |
+| F07 | Front sit, funny squished/unimpressed | Art ready |
+| F08 | Front sit, angry squeezed eyes and wow mouth | Art ready |
+| F09 | Front idle blink | Composable |
+| F10 | Front wink left eye | Art ready |
+| F11 | Front wink right eye | Art ready |
+| F12 | Front idle half-open/squint | Composable |
+| F13 | Front idle eyes opened wide | Composable |
+Expression swaps may be combined with the controls below. They are modifiers,
+not separate expression atoms:
+
+- pupils follow cursor;
+- head follows cursor;
+- ear state: relaxed down, raised, or horizontal;
+- head tilt/rotation;
+- horizontal head shake;
+- vertical nod;
+- natural blink timing.
+
+Each modifier can be applied to any compatible expression. They must not
+multiply the atomic-expression count.
+
+## B. Strict-side sitting expressions
+
+Left and right are separate callable behaviors even though right-facing art is
+normally produced by mirroring.
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| S01 | Side sit left, neutral | Previewed |
+| S02 | Side sit left, happy closed | Art ready |
+| S03 | Side sit left, happy open | Art ready |
+| S04 | Side sit left, wow | Art ready |
+| S05 | Side sit right, neutral | Composable |
+| S06 | Side sit right, happy closed | Composable |
+| S07 | Side sit right, happy open | Composable |
+| S08 | Side sit right, wow | Composable |
+
+## C. Three-quarter expressions
+
+The approved full-head three-quarter set disables live mouse tracking. Mirrored
+variants count as separate atoms.
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| Q01 | Three-quarter left, neutral | Art ready |
+| Q02 | Three-quarter left, happy closed | Art ready |
+| Q03 | Three-quarter left, happy open | Art ready |
+| Q04 | Three-quarter left, unimpressed | Art ready |
+| Q05 | Three-quarter left, wink | Art ready |
+| Q06 | Three-quarter left, wow | Art ready |
+| Q07 | Three-quarter right, neutral | Art ready |
+| Q08 | Three-quarter right, happy closed | Art ready |
+| Q09 | Three-quarter right, happy open | Art ready |
+| Q10 | Three-quarter right, unimpressed | Art ready |
+| Q11 | Three-quarter right, wink | Art ready |
+| Q12 | Three-quarter right, wow | Art ready |
+| Q13 | Three-quarter upright, neutral | Art ready |
+| Q14 | Three-quarter upright, happy | Art ready |
+| Q15 | Three-quarter upright, concerned | Art ready |
+| Q16 | Three-quarter upright, wink | Art ready |
+| Q17 | Three-quarter upright, wow | Art ready |
+
+## D. Rear views
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| R01 | Rear straight sit/idle | Art ready |
+| R02 | Rear three-quarter left idle | Art ready |
+| R03 | Rear three-quarter right idle | Art ready |
+| R04 | Turn from side into rear view | Composable |
+| R05 | Turn from rear into side view | Composable |
+
+Rear horizontal walking and running are excluded. Ordinary horizontal travel
+uses strict-side movement.
+
+## E. Resting and sleeping
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| L01 | Side lie awake, facing left | Art ready |
+| L02 | Side lie sleepy, facing left | Art ready |
+| L03 | Side lie sleeping, facing left | Art ready |
+| L04 | Side lie awake, facing right | Composable |
+| L05 | Side lie sleepy, facing right | Composable |
+| L06 | Side lie sleeping, facing right | Composable |
+| L07 | Front compact sleep, chin on paws | Art ready |
+| L08 | Three-quarter relaxed sleep, normal neck height | Art ready |
+| L09 | Three-quarter deep sleep, chin lowered | Art ready |
+| L10 | Wake from sleep | Composable |
+| L11 | Settle from awake lie into sleep | Composable |
+
+## F. Ground locomotion
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| M01 | Sit to movement transition, facing left | Previewed |
+| M02 | Sit to movement transition, facing right | Composable |
+| M03 | Small trot in place, facing left | Previewed |
+| M04 | Small trot in place, facing right | Previewed |
+| M05 | Travel left with small trot | Previewed |
+| M06 | Travel right with small trot | Previewed |
+| M07 | Movement to sit transition, facing left | Previewed |
+| M08 | Movement to sit transition, facing right | Composable |
+| M09 | Autonomous patrol left | Previewed |
+| M10 | Autonomous patrol right | Previewed |
+| M11 | Stop at left screen edge and turn | Previewed |
+| M12 | Stop at right screen edge and turn | Previewed |
+
+## G. Side jumping
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| J01 | Full side jump in place, facing left | Previewed |
+| J02 | Full side jump in place, facing right | Composable |
+| J03 | Travel left with side jump | Composable |
+| J04 | Travel right with side jump | Composable |
+| J05 | Jump up onto a platform from the left-facing side | Composable |
+| J06 | Jump up onto a platform from the right-facing side | Composable |
+| J07 | Jump down from a platform toward the left | Composable |
+| J08 | Jump down from a platform toward the right | Composable |
+
+The same six-stage body clip is moved along different physics trajectories;
+these are distinct state-machine atoms but do not require new pictures.
+
+## H. Front falling and landing
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| D01 | Lose support/start falling, front view | Previewed |
+| D02 | Continue free fall, front view | Previewed |
+| D03 | Front impact and maximum squash | Previewed |
+| D04 | Front recovery to low sprawl | Previewed |
+| D05 | Complete front fall-to-recovery sequence | Previewed |
+| D06 | Recover from low sprawl to normal idle | Composable |
+
+## I. Rear vertical movement
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| V01 | Rear anticipation and vertical takeoff | Previewed |
+| V02 | Rear vertical airborne loop | Previewed |
+| V03 | Rear vertical descent and landing | Previewed |
+| V04 | Complete rear vertical jump | Previewed |
+
+## J. Window-platform climb and peeking
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| P01 | Ears and paws appear from below | Art ready |
+| P02 | Partial head/eyes appear from below | Art ready |
+| P03 | Full eyes peek with horizontal ears | Art ready |
+| P04 | Chin and chest emerge with relaxed ears | Art ready |
+| P05 | Complete climb into front platform sit | Art ready |
+| P06 | Reverse climb and hide below platform | Composable |
+| P07 | Hold ears-only peek | Art ready |
+| P08 | Hold eyes-only peek | Art ready |
+| P09 | Hold full-eye horizontal-ear peek | Art ready |
+| P10 | Hold chin-and-chest watch pose | Art ready |
+| P11 | Platform front sit idle | Art ready |
+| P12 | Platform side lie awake | Composable |
+| P13 | Platform side sleep | Composable |
+| P14 | Platform front compact sleep | Composable |
+| P15 | Platform three-quarter relaxed sleep | Composable |
+| P16 | Platform three-quarter deep sleep | Composable |
+| P17 | Platform support disappears | Composable |
+
+Window geometry and clipping are renderer responsibilities. No window frame is
+baked into character art.
+
+## K. Ear grabbing
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| G01 | Grab left ear and enter hanging pose | Previewed |
+| G02 | Swing while held by left ear | Previewed |
+| G03 | Release left ear into front fall | Previewed |
+| G04 | Grab right ear and enter hanging pose | Art ready |
+| G05 | Swing while held by right ear | Composable |
+| G06 | Release right ear into front fall | Composable |
+| G07 | Left-ear angry squeezed expression while hanging | Previewed |
+| G08 | Right-ear angry squeezed expression while hanging | Art ready |
+| G09 | Neutral/resigned expression while hanging | Art ready |
+
+Body grabbing and tail grabbing are excluded.
+
+## L. Props and holding
+
+Each hold composition is a distinct atomic state because hand placement and
+object silhouette differ.
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| H01 | Three-quarter neutral, empty hands | Art ready |
+| H02 | Hold envelope | Art ready |
+| H03 | Hold coffee mug | Art ready |
+| H04 | Hold heart pillow | Art ready |
+| H05 | Hold mint Christmas bauble | Art ready |
+| H06 | Hold pink-purple glass bauble | Art ready |
+| H07 | Hold carrot | Art ready |
+
+## M. Generic prop seeking, pickup, and put-down
+
+These behaviors accept a prop identifier. They are not redrawn once per prop.
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| O01 | Notice a prop | Art ready |
+| O02 | Look toward a prop | Composable |
+| O03 | Decide to approach a prop | Composable |
+| O04 | Approach a prop | Composable |
+| O05 | Stop beside and inspect a prop | Composable |
+| O06 | Reach toward a prop | Previewed |
+| O07 | Lift a prop | Previewed |
+| O08 | Transition into the matching hold state | Previewed |
+| O09 | Carry a prop with whole-body bounce | Composable |
+| O10 | Lower a prop | Previewed |
+| O11 | Release/put down a prop | Previewed |
+| O12 | Return from prop interaction to idle | Composable |
+
+The prop must retain one scale from ground placement through pickup, holding,
+and put-down.
+
+## N. General desktop control atoms
+
+These have no additional character art but must be explicit state-machine
+behaviors.
+
+| ID | Atomic behavior | Status |
+| --- | --- | --- |
+| C01 | User drags the whole pet to a new position | Previewed |
+| C02 | Clamp pet to the current monitor | Composable |
+| C03 | Choose an autonomous destination | Composable |
+| C04 | Cross from one monitor to another | Composable |
+| C05 | Align feet/body to desktop ground | Previewed |
+| C06 | Align body to a detected window platform | Composable |
+| C07 | React when supporting window moves | Composable |
+| C08 | React when supporting window closes | Composable |
+| C09 | Idle behavior scheduler chooses the next atom | Composable |
+| C10 | Interrupt a behavior safely for user interaction | Composable |
+
+## Deliberately Excluded
+
+| ID | Behavior | Decision |
+| --- | --- | --- |
+| X01 | Tail grabbing | Excluded |
+| X02 | Body grabbing | Excluded |
+| X03 | Rear horizontal walk/run/bound | Excluded |
+| X04 | Separate carrying walk cycle for every prop | Excluded |
+| X05 | Separate redrawn pickup animation for every prop | Excluded |
+
+## Recommended Implementation Order
+
+1. Front idle and expression controller: F01-F13 plus reusable ear, tracking,
+   tilt, shake, nod, and blink modifiers.
+2. Unified side locomotion and transitions: S01-S08, M01-M12.
+3. Side jump with physics trajectories: J01-J08.
+4. Platform detection, alignment, and support loss: P01-P17, D01-D06.
+5. Ear grabbing as an interruptible interaction: G01-G09.
+6. Rest and sleep scheduler: L01-L11.
+7. Generic prop lifecycle: H01-H07, O01-O12.
+8. Multi-monitor autonomy and global interruption rules: C01-C10.
+
+This order proves the reusable runtime architecture early while using the
+largest amount of already-approved art.

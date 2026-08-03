@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "view": "front",
+  "modifiers": {
+    "ear_state": {
+      "type": "enum",
+      "values": ["relaxed_down", "raised", "horizontal"],
+      "default": "relaxed_down",
+      "root_anchors": {"left": [206, 204], "right": [434, 204]}
+    },
+    "pupil_tracking": {
+      "type": "cursor_tracking",
+      "max_offset_px": [10, 7],
+      "default": false
+    },
+    "head_tracking": {
+      "type": "cursor_tracking",
+      "max_offset_px": [9, 6],
+      "max_rotation_degrees": 3,
+      "default": false
+    },
+    "head_motion": {
+      "type": "transform",
+      "pivot": [320, 402],
+      "tilt_range_degrees": [-6, 6],
+      "supports": ["tilt", "shake", "nod"]
+    },
+    "natural_blink": {
+      "type": "timed_overlay",
+      "atom": "../atoms/front/front_sit_blink.json",
+      "duration_ms": 120,
+      "interval_range_ms": [2600, 6200],
+      "default": true
+    }
+  }
+}

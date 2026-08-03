@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "front.sit.wow",
+  "type": "expression",
+  "view": "front",
+  "pose": "sit",
+  "expression": "wow",
+  "label": {"en": "Wow", "zh_TW": "驚訝圓嘴"},
+  "render": {"preset": "../../presets/wow.json"},
+  "allows": ["ear_state", "pupil_tracking", "head_tracking", "head_motion", "natural_blink"]
+}

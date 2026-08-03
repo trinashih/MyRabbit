@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "front.sit.angry_squeezed",
+  "type": "expression",
+  "view": "front",
+  "pose": "sit",
+  "expression": "angry_squeezed",
+  "label": {"en": "Angry Squeezed", "zh_TW": "生氣用力閉眼"},
+  "render": {"preset": "../../presets/angry_squeezed_wow.json"},
+  "allows": ["ear_state", "head_motion"]
+}

@@ -213,6 +213,15 @@ When starting work, read this file first, then inspect the repository before pro
   throughout rather than generating new art.
 - `docs/ASSET_INVENTORY.md` is the concise index of available pose, animation,
   interaction, and prop coverage.
+- Atomic-behavior milestone 1/15 is complete. The JSON-driven front registry
+  lives under `characters/companion_v1/atoms/front/` and contains 13 approved
+  expression/eye atoms, including separate left- and right-eye winks.
+  `characters/companion_v1/modifiers/front_controls.json` separately defines
+  reusable ear states, pupil/head tracking, head motion, and natural blink;
+  these modifiers must not be counted as separate expressions or multiplied
+  into JSON combinations. `desktop_pet/front_atomic_preview.py` is the visual
+  QA app. Raised ears align their actual bottom roots to the locked front-ear
+  anchors and require the taller safety canvas.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "front.sit.half_open",
+  "type": "expression",
+  "view": "front",
+  "pose": "sit",
+  "expression": "half_open",
+  "label": {"en": "Half-open Eyes", "zh_TW": "半睜眼"},
+  "render": {"base_preset": "../../presets/neutral.json", "eye_state": "half"},
+  "allows": ["ear_state", "pupil_tracking", "head_tracking", "head_motion"]
+}

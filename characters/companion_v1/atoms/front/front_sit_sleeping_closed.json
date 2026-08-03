@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "front.sit.sleeping_closed",
+  "type": "expression",
+  "view": "front",
+  "pose": "sit",
+  "expression": "sleeping_closed",
+  "label": {"en": "Sleeping Closed Eyes", "zh_TW": "睡眠閉眼"},
+  "render": {"preset": "../../presets/sleeping_closed_eyes.json"},
+  "allows": ["ear_state", "head_motion"]
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "front.sit.wink_right",
+  "type": "transient_expression",
+  "view": "front",
+  "pose": "sit",
+  "expression": "wink_right",
+  "label": {"en": "Wink Right Eye", "zh_TW": "眨右眼"},
+  "render": {"base_preset": "../../presets/neutral.json", "eye_state": "wink_right"},
+  "allows": ["ear_state", "head_motion"],
+  "default_duration_ms": 420
+}

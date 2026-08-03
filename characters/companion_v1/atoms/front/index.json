@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "category": "front_idle_expressions",
+  "view": "front",
+  "pose": "sit",
+  "atoms": [
+    "front_sit_neutral.json",
+    "front_sit_happy_open.json",
+    "front_sit_wow.json",
+    "front_sit_happy_closed.json",
+    "front_sit_smile_closed.json",
+    "front_sit_sleeping_closed.json",
+    "front_sit_funny_squished.json",
+    "front_sit_angry_squeezed.json",
+    "front_sit_blink.json",
+    "front_sit_wink_left.json",
+    "front_sit_wink_right.json",
+    "front_sit_half_open.json",
+    "front_sit_wide_eyes.json"
+  ],
+  "modifiers": "../../modifiers/front_controls.json"
+}

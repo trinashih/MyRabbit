@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "front.sit.happy_open",
+  "type": "expression",
+  "view": "front",
+  "pose": "sit",
+  "expression": "happy_open",
+  "label": {"en": "Happy Open Mouth", "zh_TW": "開心張嘴"},
+  "render": {"preset": "../../presets/happy_open.json"},
+  "allows": ["ear_state", "pupil_tracking", "head_tracking", "head_motion", "natural_blink"]
+}
