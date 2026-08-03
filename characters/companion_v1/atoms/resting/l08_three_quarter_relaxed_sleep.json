@@ -1,0 +1,15 @@
+{
+  "id": "rest.three_quarter.relaxed_sleep",
+  "catalog_id": "L08",
+  "label": {
+    "zh_TW": "三分之四輕鬆睡姿",
+    "en": "Three-quarter relaxed sleep"
+  },
+  "type": "pose",
+  "view": "three_quarter",
+  "state": "sleeping",
+  "render": {
+    "pose": "../../poses/lie_three_quarter_sleeping_v1.json",
+    "mirror": false
+  }
+}

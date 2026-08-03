@@ -1,0 +1,39 @@
+{
+  "name": "Mint Companion - Strict Side Sit Happy Closed Standardized",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "side_full/body_side_sit_chubby_color_warm_v5.png",
+      "x": 187,
+      "y": 374,
+      "width": 563,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/happy_closed.png",
+      "x": 90,
+      "y": 102,
+      "width": 504,
+      "z": 30
+    },
+    {
+      "name": "neck_seam_cover",
+      "file": "side_heads/neck_fur_overlay_warm_v1.png",
+      "x": 90,
+      "y": 102,
+      "width": 504,
+      "z": 40
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Expression head standardized to the approved strict-side body geometry"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "neck_join_y": 689
+  }
+}

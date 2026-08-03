@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "category": "rear_views",
+  "atoms": [
+    "rear_straight_idle.json",
+    "rear_three_quarter_left_idle.json",
+    "rear_three_quarter_right_idle.json",
+    "turn_side_left_to_rear.json",
+    "turn_rear_to_side_left.json"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "category": "strict_side_sit_expressions",
+  "view": "strict_side",
+  "pose": "sit",
+  "atoms": [
+    "side_sit_neutral.json",
+    "side_sit_happy_closed.json",
+    "side_sit_happy_open.json",
+    "side_sit_wow.json"
+  ],
+  "modifiers": "../../modifiers/side_sit_controls.json"
+}

@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"three_quarter.left.wink","type":"expression","view":"three_quarter_left","expression":"wink","label":{"en":"Three-quarter Left Wink","zh_TW":"左三分之四眨眼"},"render":{"pose":"../../poses/three_quarter_full_head_wink.json"}}

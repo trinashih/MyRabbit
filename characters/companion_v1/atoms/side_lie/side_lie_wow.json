@@ -1,0 +1,6 @@
+{
+  "id": "side_lie.expression.wow",
+  "label": {"zh_TW": "側趴驚訝", "en": "Side lie surprised"},
+  "expression": "wow",
+  "render": {"pose": "../../poses/side_full_lie_wow_v1.json"}
+}

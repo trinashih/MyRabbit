@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"three_quarter.right.neutral","type":"expression","view":"three_quarter_right","expression":"neutral","label":{"en":"Three-quarter Right Neutral","zh_TW":"右三分之四一般表情"},"render":{"pose":"../../poses/three_quarter_full_head_neutral_mirrored.json"}}

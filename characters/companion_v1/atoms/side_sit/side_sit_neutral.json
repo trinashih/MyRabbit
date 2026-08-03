@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "side.sit.neutral",
+  "type": "expression",
+  "view": "strict_side",
+  "pose": "sit",
+  "expression": "neutral",
+  "label": {"en": "Side Sit Neutral", "zh_TW": "側面坐姿一般表情"},
+  "render": {"pose": "../../poses/side_full_sit_neutral_standardized.json"},
+  "allows": ["facing"]
+}

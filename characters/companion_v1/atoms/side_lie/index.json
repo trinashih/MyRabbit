@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "category": "strict_side_lie_expressions",
+  "view": "strict_side",
+  "pose": "lie",
+  "atoms": [
+    "side_lie_neutral.json",
+    "side_lie_happy_closed.json",
+    "side_lie_happy_open.json",
+    "side_lie_wow.json"
+  ]
+}

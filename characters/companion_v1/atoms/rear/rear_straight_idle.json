@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "rear.straight.idle",
+  "type": "pose",
+  "view": "rear",
+  "label": {"en": "Rear Straight Idle", "zh_TW": "正背面坐姿"},
+  "render": {
+    "poses": ["../../poses/rear_straight_v1.json"],
+    "offsets": [[0, 0]],
+    "frame_ms": 1800
+  }
+}

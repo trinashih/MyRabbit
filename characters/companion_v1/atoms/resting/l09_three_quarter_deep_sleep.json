@@ -1,0 +1,15 @@
+{
+  "id": "rest.three_quarter.deep_sleep",
+  "catalog_id": "L09",
+  "label": {
+    "zh_TW": "三分之四低頭熟睡",
+    "en": "Three-quarter deep sleep"
+  },
+  "type": "pose",
+  "view": "three_quarter",
+  "state": "deep_sleep",
+  "render": {
+    "pose": "../../poses/lie_three_quarter_deep_sleep_v1.json",
+    "mirror": false
+  }
+}

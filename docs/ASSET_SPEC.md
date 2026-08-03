@@ -65,6 +65,17 @@ Registered variants:
 All six share a `360×356` registration canvas. Do not crop them independently
 or expression changes will cause the head to jump.
 
+For atomic set 3/15, the approved runtime variants are the corresponding
+`*_long_near_ear_v1.png` files. They preserve every face pixel while extending
+the near drooping ear downward by 18 percent around its locked root and the
+far ear tip by approximately 9 percent. The far-ear edit is restricted to its
+lower tip; never extend its upper region because that overlaps the eye and
+cheek in this three-quarter artwork. The taller transparent canvas prevents
+tip clipping without changing the registered width or head position.
+Q01-Q06 use these six heads; Q07-Q12 mirror the same files. The original
+short-ear PNGs remain source material and must not be selected by the atom
+poses.
+
 Both original and horizontally mirrored pose JSON files are stored under
 `characters/companion_v1/poses/`.
 
@@ -78,6 +89,12 @@ Rear assets live under `assets/parts/companion_v1/rear/`.
 
 Their rendered alpha bounds are aligned with the standard seated pose: visible
 top `y=161`, visible bottom `y=889`.
+
+Atomic set 4/15 uses these three rear views as R01-R03. R04 and R05 are
+three-frame discrete turns between the approved left-facing side sit, rear
+three-quarter, and straight rear. The side-sit frame receives only a runtime
+`(0, 63)` translation to match the rear ground line. Do not rescale or redraw
+any frame for this transition.
 
 ## Approved Full-Side Seated Pose
 
@@ -103,6 +120,38 @@ pose's ivory tone.
 
 Do not return to the taller blue-green body or extra-long side ear unless a
 specific animation requires a new variant.
+
+## Approved Strict-Side Sitting Expression Set (Atomic Set 2/15)
+
+The only approved JSON-driven S01-S04 set is:
+
+- Registry: `characters/companion_v1/atoms/side_sit/index.json`.
+- Shared body: `side_full/body_side_sit_chubby_color_warm_v5.png`,
+  `(187, 374)`, width `563`.
+- All four complete heads use `(90, 102)`, width `504`.
+- S01: `side_heads/neutral.png`.
+- S02: `side_heads/happy_closed.png`.
+- S03: `side_heads/happy_open.png`.
+- S04: `side_heads/wow.png`.
+- Shared foreground seam cover:
+  `side_heads/neck_fur_overlay_warm_v1.png`, `(90, 102)`, width `504`.
+- Canvas: `800x900`; ground reference: `y=830`.
+- Right-facing versions are full-canvas mirrors of these same four atoms.
+
+These four heads were produced as one matched `783x855` set. Keep each head
+complete and swap it at the same registration; do not extract face patches,
+independently resize a head, or move a head vertically to hide the neck seam.
+The seam cover is mandatory because the matched heads have a flat lower cut
+and the newer approved chubby body has an outlined oval neck opening.
+
+Do not use any of the following experiments in poses or animation:
+
+- `side_heads/*_neck_clean_v2.png` (exposes the body's neck opening);
+- `side_heads/*_standardized_v1.png` (obsolete deletion-mask experiment);
+- `side_heads/neutral_warm_*_face_v1.png` (face-patch experiment);
+- `side_full/body_side_sit_fur_v2.png` for this atom set (old small body);
+- the older non-standardized `side_full_sit_happy_*.json` and
+  `side_full_sit_wow.json` registrations.
 
 ## Handheld Props
 
@@ -256,6 +305,20 @@ chest depth, rounded low belly, thick folded legs, full rump, and ground-level
 hind-thigh fur. Earlier `short_v3`, `short_v4`, and compact `v5` experiments
 are not approved for animation because their assembled body looked too small
 or thin beside the approved locomotion cycle.
+
+### Supplemental side-lie expressions
+
+The accepted side-lie expression compositions use:
+
+- `assets/parts/companion_v1/side_full/body_side_lie_compact_chubby_v8_warm_deep.png`
+- `characters/companion_v1/atoms/side_lie/index.json`
+
+SL01-SL04 reuse the approved S01-S04 strict-side full heads on the compact
+lying body: neutral, closed-eye smile, open-mouth smile, and wow. They share
+the v6 silhouette and `ground_y: 830`; only the mint fur color is shifted
+slightly warmer and deeper to match those heads. Right-facing states are
+runtime mirrors. These are reusable pose-expression compositions, not four
+new head artworks.
 
 ## Approved Front Compact Sleeping Pose
 

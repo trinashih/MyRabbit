@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "view": "strict_side",
+  "pose": "sit",
+  "modifiers": {
+    "facing": {
+      "type": "enum",
+      "values": ["left", "right"],
+      "default": "left",
+      "implementation": {
+        "left": "source",
+        "right": "mirror_full_canvas"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "turn.side_left_to_rear",
+  "type": "sequence",
+  "view": "side_to_rear",
+  "label": {"en": "Turn Side Left to Rear", "zh_TW": "左側坐姿轉向背面"},
+  "render": {
+    "poses": [
+      "../../poses/side_full_sit_neutral_standardized.json",
+      "../../poses/rear_three_quarter_v1.json",
+      "../../poses/rear_straight_v1.json"
+    ],
+    "offsets": [[0, 63], [0, 0], [0, 0]],
+    "frame_ms": 320
+  }
+}

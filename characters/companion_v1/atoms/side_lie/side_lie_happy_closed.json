@@ -1,0 +1,6 @@
+{
+  "id": "side_lie.expression.happy_closed",
+  "label": {"zh_TW": "側趴閉眼笑", "en": "Side lie happy, eyes closed"},
+  "expression": "happy_closed",
+  "render": {"pose": "../../poses/side_full_lie_happy_closed_v1.json"}
+}

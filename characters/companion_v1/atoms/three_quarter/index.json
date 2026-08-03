@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "category": "three_quarter_expressions",
+  "atoms": [
+    "three_quarter_left_neutral.json",
+    "three_quarter_left_happy_closed.json",
+    "three_quarter_left_happy_open.json",
+    "three_quarter_left_unimpressed.json",
+    "three_quarter_left_wink.json",
+    "three_quarter_left_wow.json",
+    "three_quarter_right_neutral.json",
+    "three_quarter_right_happy_closed.json",
+    "three_quarter_right_happy_open.json",
+    "three_quarter_right_unimpressed.json",
+    "three_quarter_right_wink.json",
+    "three_quarter_right_wow.json"
+  ]
+}

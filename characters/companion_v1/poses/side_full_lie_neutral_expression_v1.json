@@ -1,0 +1,39 @@
+{
+  "name": "Mint Companion — Side Lie Neutral Expression v1",
+  "canvas": [900, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "side_full/body_side_lie_compact_chubby_v8_warm_deep.png",
+      "x": 175,
+      "y": 539,
+      "width": 650,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral.png",
+      "x": 90,
+      "y": 127,
+      "width": 504,
+      "z": 30
+    },
+    {
+      "name": "neck_fur_overlay",
+      "file": "side_heads/neck_fur_overlay_warm_v1.png",
+      "x": 90,
+      "y": 127,
+      "width": 504,
+      "z": 40
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Bound full-side head"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [90, 127, 504]
+  }
+}

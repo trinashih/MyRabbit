@@ -1,0 +1,39 @@
+{
+  "name": "Mint Companion - Strict Side Sit Neutral Standardized",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "side_full/body_side_sit_chubby_color_warm_v5.png",
+      "x": 187,
+      "y": 374,
+      "width": 563,
+      "z": 10
+    },
+    {
+      "name": "head",
+      "file": "side_heads/neutral.png",
+      "x": 90,
+      "y": 102,
+      "width": 504,
+      "z": 30
+    },
+    {
+      "name": "neck_seam_cover",
+      "file": "side_heads/neck_fur_overlay_warm_v1.png",
+      "x": 90,
+      "y": 102,
+      "width": 504,
+      "z": 40
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Complete matched head from the original four-expression set"
+  },
+  "anchors": {
+    "ground_y": 830,
+    "head_binding": [90, 102, 504]
+  }
+}

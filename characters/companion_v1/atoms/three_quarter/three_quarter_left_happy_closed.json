@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"three_quarter.left.happy_closed","type":"expression","view":"three_quarter_left","expression":"happy_closed","label":{"en":"Three-quarter Left Happy Closed","zh_TW":"左三分之四閉眼開心"},"render":{"pose":"../../poses/three_quarter_full_head_happy_closed.json"}}

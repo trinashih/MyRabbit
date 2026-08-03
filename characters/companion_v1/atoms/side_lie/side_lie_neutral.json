@@ -1,0 +1,6 @@
+{
+  "id": "side_lie.expression.neutral",
+  "label": {"zh_TW": "側趴普通", "en": "Side lie neutral"},
+  "expression": "neutral",
+  "render": {"pose": "../../poses/side_full_lie_neutral_expression_v1.json"}
+}

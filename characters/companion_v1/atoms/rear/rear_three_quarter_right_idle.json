@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "rear.three_quarter_right.idle",
+  "type": "pose",
+  "view": "rear_three_quarter_right",
+  "label": {"en": "Rear Three-quarter Right", "zh_TW": "右後三分之四坐姿"},
+  "render": {
+    "poses": ["../../poses/rear_three_quarter_mirrored_v1.json"],
+    "offsets": [[0, 0]],
+    "frame_ms": 1800
+  }
+}

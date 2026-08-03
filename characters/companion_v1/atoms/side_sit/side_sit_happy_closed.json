@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "side.sit.happy_closed",
+  "type": "expression",
+  "view": "strict_side",
+  "pose": "sit",
+  "expression": "happy_closed",
+  "label": {"en": "Side Sit Happy Closed", "zh_TW": "側面坐姿開心閉眼"},
+  "render": {"pose": "../../poses/side_full_sit_happy_closed_standardized.json"},
+  "allows": ["facing"]
+}

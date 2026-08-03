@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"three_quarter.right.wow","type":"expression","view":"three_quarter_right","expression":"wow","label":{"en":"Three-quarter Right Wow","zh_TW":"右三分之四驚訝"},"render":{"pose":"../../poses/three_quarter_full_head_wow_mirrored.json"}}

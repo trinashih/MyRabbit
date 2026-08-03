@@ -83,11 +83,9 @@ variants count as separate atoms.
 | Q10 | Three-quarter right, unimpressed | Art ready |
 | Q11 | Three-quarter right, wink | Art ready |
 | Q12 | Three-quarter right, wow | Art ready |
-| Q13 | Three-quarter upright, neutral | Art ready |
-| Q14 | Three-quarter upright, happy | Art ready |
-| Q15 | Three-quarter upright, concerned | Art ready |
-| Q16 | Three-quarter upright, wink | Art ready |
-| Q17 | Three-quarter upright, wow | Art ready |
+The earlier Q13-Q17 upright-ear drafts are excluded. They mixed the modular
+front face with the three-quarter body and do not match the approved character
+design. Do not register or preview them as three-quarter atoms.
 
 ## D. Rear views
 
@@ -106,15 +104,15 @@ uses strict-side movement.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| L01 | Side lie awake, facing left | Art ready |
-| L02 | Side lie sleepy, facing left | Art ready |
-| L03 | Side lie sleeping, facing left | Art ready |
-| L04 | Side lie awake, facing right | Composable |
-| L05 | Side lie sleepy, facing right | Composable |
-| L06 | Side lie sleeping, facing right | Composable |
-| L07 | Front compact sleep, chin on paws | Art ready |
-| L08 | Three-quarter relaxed sleep, normal neck height | Art ready |
-| L09 | Three-quarter deep sleep, chin lowered | Art ready |
+| L01 | Side lie awake, facing left | Excluded from 5/15; optional future side-rest state |
+| L02 | Side lie sleepy, facing left | Excluded from 5/15; optional future side-rest state |
+| L03 | Side lie sleeping, facing left | Excluded from 5/15; optional future side-rest state |
+| L04 | Side lie awake, facing right | Excluded from 5/15; optional future mirror state |
+| L05 | Side lie sleepy, facing right | Excluded from 5/15; optional future mirror state |
+| L06 | Side lie sleeping, facing right | Excluded from 5/15; optional future mirror state |
+| L07 | Front compact sleep, chin on paws | 5/15 approved |
+| L08 | Three-quarter relaxed sleep, normal neck height | 5/15 approved |
+| L09 | Three-quarter deep sleep, chin lowered | 5/15 approved |
 | L10 | Wake from sleep | Composable |
 | L11 | Settle from awake lie into sleep | Composable |
 

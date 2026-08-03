@@ -14,6 +14,9 @@ coordinates, and locked visual decisions.
 - Approved rear sitting pose.
 - Approved three-quarter and mirrored three-quarter poses.
 - Six full-head three-quarter expressions for static states.
+- The modular upright-ear drafts that combine a front face with the
+  three-quarter body are excluded; use only the matched full-head set and its
+  mirrored versions.
 - Seven long-ear low three-quarter expression candidates; the sleeping-bowl
   head is approved in assembled sleeping poses.
 - Angry squeezed-eye expression for either left- or right-ear grabbing.
@@ -46,6 +49,13 @@ coordinates, and locked visual decisions.
 - Full front sit aligned to the platform edge.
 - Existing lying and sleeping poses can be aligned to a platform by the
   renderer; no separate window-frame artwork is baked into the character.
+
+### Resting and sleeping
+
+- Front compact chin-on-paws sleep (L07).
+- Three-quarter relaxed sleep and lowered-head deep sleep (L08-L09).
+- Supplemental strict-side compact lying compositions SL01-SL04 reuse the
+  approved S01-S04 heads and mirror at runtime for right-facing states.
 
 ### Mouse interaction
 

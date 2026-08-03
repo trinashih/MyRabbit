@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"three_quarter.right.happy_open","type":"expression","view":"three_quarter_right","expression":"happy_open","label":{"en":"Three-quarter Right Happy Open","zh_TW":"右三分之四張嘴開心"},"render":{"pose":"../../poses/three_quarter_full_head_happy_open_mirrored.json"}}

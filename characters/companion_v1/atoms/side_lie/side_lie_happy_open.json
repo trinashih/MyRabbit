@@ -1,0 +1,6 @@
+{
+  "id": "side_lie.expression.happy_open",
+  "label": {"zh_TW": "側趴張嘴笑", "en": "Side lie happy, mouth open"},
+  "expression": "happy_open",
+  "render": {"pose": "../../poses/side_full_lie_happy_open_v1.json"}
+}

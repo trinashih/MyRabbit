@@ -19,6 +19,9 @@ The current work is the character-art and asset-production pipeline, especially 
 8. Read `docs/INTERACTION_ROADMAP.md` before producing new animation art. New
    assets must support a recorded interaction or be explicitly approved as a
    new behavior.
+9. On Windows, launch PySide desktop previews with the virtual environment's
+   `pythonw.exe`, never `python.exe`. The latter creates an unwanted black
+   console window beside the transparent desktop pet.
 
 ## Agent Handoff Protocol
 At the end of any substantial work session, update the `Current State` section below with:
@@ -137,6 +140,32 @@ When starting work, read this file first, then inspect the repository before pro
   compact torso length and substantial chest, belly, rump, and leg volume.
   Do not restore the earlier thin/tiny compositions or the 800px canvas that
   clipped the tail.
+- Atomic-behavior milestone 5/15 must use that approved strict-side lying body
+  for L01-L06. Everything under
+  `assets/parts/companion_v1/lie_side/` is deprecated and forbidden for new
+  previews or runtime registries. The deleted `resting_candidate_preview.py`
+  incorrectly mixed those old assets into 5/15. If matching sleepy/sleeping
+  strict-side heads do not exist, stop and prepare matching heads; never fall
+  back to the deprecated body or a front-facing head.
+- L01 and mirrored L04 are excluded from the numbered sleep subset of atomic
+  milestone 5/15. The older neutral side-lie pose continues to reference v6.
+- Atomic-behavior milestone 5/15 is saved and owner-approved with three states
+  only. Its authoritative registry is
+  `characters/companion_v1/atoms/resting/index.json`: L07 is the front compact
+  chin-on-paws sleep, L08 is three-quarter relaxed sleep at normal neck
+  height, and L09 is three-quarter deep sleep with the head lowered 80 px.
+  L01-L06 side-lying variants are outside this milestone and are optional
+  future states; their absence does not make 5/15 incomplete. The desktop QA
+  app is `desktop_pet/resting_atomic_preview.py` and must be launched on
+  Windows with `.venv/Scripts/pythonw.exe` to avoid a console window.
+- A supplemental strict-side lying expression set is also owner-approved and
+  recorded under `characters/companion_v1/atoms/side_lie/`. SL01-SL04 reuse
+  the already-approved 2/15 S01-S04 full heads (neutral, closed-eye smile,
+  open-mouth smile, and wow) on the compact/chubby lying body. They are useful
+  pose-expression compositions but do not count as four new head artworks.
+  All four use the accepted warmer/deeper
+  `body_side_lie_compact_chubby_v8_warm_deep.png`, share ground line `y=830`,
+  and mirror in code for right-facing states. The v7 intermediate was removed.
 - The front-facing compact sleeping pose is owner-approved:
   `characters/companion_v1/poses/lie_front_sleeping_compact_v1.json`, using
   `lie_front/body_lie_front_compact_chubby_v1.png`. It has two forward paws,
@@ -222,6 +251,37 @@ When starting work, read this file first, then inspect the repository before pro
   into JSON combinations. `desktop_pet/front_atomic_preview.py` is the visual
   QA app. Raised ears align their actual bottom roots to the locked front-ear
   anchors and require the taller safety canvas.
+- Atomic-behavior milestone 2/15 strict-side sitting S01-S04 is owner-approved.
+  The authoritative registry is
+  `characters/companion_v1/atoms/side_sit/index.json`. All four atoms share
+  `body_side_sit_chubby_color_warm_v5.png` at `(187, 374)`, width `563`, and
+  swap the original matched complete `783x855` heads (`neutral`,
+  `happy_closed`, `happy_open`, and `wow`) at `(90, 102)`, width `504`.
+  `neck_fur_overlay_warm_v1.png` is a mandatory foreground seam cover at the
+  same registration. It removes the visible flat neck cut without moving,
+  resizing, or altering the four heads. Right-facing variants are mirrors.
+  Never use the `*_neck_clean_v2`, `*_standardized_v1`, or
+  `neutral_warm_*_face_v1` experiments; they either expose the body neck rim
+  or incorrectly rebuild the matched heads.
+- Atomic-behavior milestone 3/15 is owner-approved with 12 states only:
+  Q01-Q06 are the six matched full-head three-quarter expressions and Q07-Q12
+  mirror them. The rejected upright-ear Q13-Q17 drafts mixed a modular front
+  face with the three-quarter body and must never be restored. The approved
+  head files end in `*_long_near_ear_v1.png`: the near drooping ear is
+  extended downward by 18 percent and the far ear's lower tip by about
+  9 percent. The far ear remains shorter for perspective, but is no longer as
+  stubby as the source. Never warp its upper region: two rejected experiments
+  touched the eye/cheek and produced visible defects. All face pixels, ear
+  roots, registration widths, coordinates, and body art stay unchanged.
+  Original short-ear heads remain source material but are not runtime assets
+  for 3/15.
+- Atomic-behavior milestone 4/15 rear views is owner-approved. The registry is
+  `characters/companion_v1/atoms/rear/index.json`: R01 is straight rear, R02
+  and R03 are the matched rear three-quarter pose and its mirror, and R04/R05
+  are the discrete side-left ↔ rear-three-quarter ↔ straight-rear turn
+  sequences. Rear frames remain unchanged. Only the approved side-sit frame is
+  translated down by 63 px inside the sequence so all frames share the rear
+  ground line; never scale the approved poses to fake alignment.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate

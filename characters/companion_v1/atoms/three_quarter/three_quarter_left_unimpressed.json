@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"three_quarter.left.unimpressed","type":"expression","view":"three_quarter_left","expression":"unimpressed","label":{"en":"Three-quarter Left Unimpressed","zh_TW":"左三分之四無言表情"},"render":{"pose":"../../poses/three_quarter_full_head_unimpressed.json"}}

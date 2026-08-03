@@ -1,0 +1,15 @@
+{
+  "id": "rest.front_compact.sleep",
+  "catalog_id": "L07",
+  "label": {
+    "zh_TW": "正面短胖趴睡",
+    "en": "Front compact sleep"
+  },
+  "type": "pose",
+  "view": "front",
+  "state": "sleeping",
+  "render": {
+    "pose": "../../poses/lie_front_sleeping_compact_v1.json",
+    "mirror": false
+  }
+}
