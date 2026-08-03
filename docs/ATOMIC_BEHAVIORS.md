@@ -177,10 +177,15 @@ for this observation.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| V01 | Rear anticipation and vertical takeoff | Previewed |
-| V02 | Rear vertical airborne loop | Previewed |
-| V03 | Rear vertical descent and landing | Previewed |
-| V04 | Complete rear vertical jump | Previewed |
+| V01 | Rear anticipation and vertical takeoff | 9/15 approved |
+| V02 | Rear vertical airborne loop | 9/15 approved |
+| V03 | Rear vertical descent and landing | 9/15 approved |
+| V04 | Complete rear vertical jump | 9/15 approved |
+
+The approved source artwork and its per-frame apparent-size relationship stay
+unchanged. The desktop preview may be somewhat large relative to other atom
+groups; calibrate the whole group's runtime display scale during integration,
+without resizing or regenerating individual source frames.
 
 ## J. Window-platform climb and peeking
 

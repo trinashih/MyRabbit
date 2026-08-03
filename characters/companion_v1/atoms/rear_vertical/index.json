@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "category": "rear_vertical_movement",
+  "atoms": [
+    "v01_takeoff.json",
+    "v02_airborne_loop.json",
+    "v03_descent_landing.json",
+    "v04_complete_jump.json"
+  ]
+}

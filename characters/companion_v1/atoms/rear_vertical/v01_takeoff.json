@@ -1,0 +1,10 @@
+{
+  "id": "rear_vertical.takeoff",
+  "catalog_id": "V01",
+  "label": {"zh_TW": "背面預備與垂直起跳", "en": "Rear anticipation and vertical takeoff"},
+  "frames": [
+    {"file": "frame_01_anticipation_v1_connected.png", "width": 390, "lift": 0, "duration_ms": 320},
+    {"file": "frame_02_takeoff_v1_connected.png", "width": 390, "lift": 75, "duration_ms": 125}
+  ],
+  "runtime": {"loop": false, "next": "V02"}
+}

@@ -1,0 +1,11 @@
+{
+  "id": "rear_vertical.descent_landing",
+  "catalog_id": "V03",
+  "label": {"zh_TW": "背面垂直下降與落地", "en": "Rear vertical descent and landing"},
+  "frames": [
+    {"file": "frame_04_descent_tuck_v1_connected.png", "width": 390, "lift": 85, "duration_ms": 150},
+    {"file": "frame_05_compressed_landing_v1_connected.png", "width": 397, "lift": 0, "duration_ms": 250},
+    {"file": "../rear/rear_straight_v1.png", "width": 351, "lift": 0, "duration_ms": 700}
+  ],
+  "runtime": {"loop": false, "next": "rear.straight.idle"}
+}

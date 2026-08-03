@@ -308,6 +308,14 @@ When starting work, read this file first, then inspect the repository before pro
   `front.sit.neutral`. The current desktop preview looks somewhat large; this
   is a runtime display-scale calibration issue for later integration. Preserve
   the full-resolution source frames and do not resize or regenerate them.
+- Atomic-behavior milestone 9/15 rear vertical movement is owner-approved.
+  Its V01-V04 registry is
+  `characters/companion_v1/atoms/rear_vertical/index.json`: takeoff, airborne
+  loop, descent/landing, and the complete jump. It uses the approved
+  `frame_03_vertical_airborne_v2_connected.png` and recovers into
+  `rear_straight_v1.png`. The desktop preview may be too large relative to
+  other groups; later adjust one runtime scale for the whole group while
+  preserving every source image and the approved per-frame size relationship.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate

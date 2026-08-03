@@ -1,0 +1,14 @@
+{
+  "id": "rear_vertical.complete_jump",
+  "catalog_id": "V04",
+  "label": {"zh_TW": "完整背面垂直跳躍", "en": "Complete rear vertical jump"},
+  "frames": [
+    {"file": "frame_01_anticipation_v1_connected.png", "width": 390, "lift": 0, "duration_ms": 320},
+    {"file": "frame_02_takeoff_v1_connected.png", "width": 390, "lift": 75, "duration_ms": 125},
+    {"file": "frame_03_vertical_airborne_v2_connected.png", "width": 423, "lift": 165, "duration_ms": 210},
+    {"file": "frame_04_descent_tuck_v1_connected.png", "width": 390, "lift": 85, "duration_ms": 150},
+    {"file": "frame_05_compressed_landing_v1_connected.png", "width": 397, "lift": 0, "duration_ms": 250},
+    {"file": "../rear/rear_straight_v1.png", "width": 351, "lift": 0, "duration_ms": 700}
+  ],
+  "runtime": {"loop": false, "next": "rear.straight.idle"}
+}
