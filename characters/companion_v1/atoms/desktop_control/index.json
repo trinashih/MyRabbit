@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "category": "desktop_control",
+  "compatible_side_expressions": [
+    "neutral",
+    "happy_closed",
+    "happy_open",
+    "wow"
+  ],
+  "atoms": [
+    {"catalog_id": "C01", "id": "control.drag_pet", "label": {"zh_TW": "拖曳整隻桌寵", "en": "Drag the whole pet"}, "kind": "input_interrupt"},
+    {"catalog_id": "C02", "id": "control.clamp_to_monitor", "label": {"zh_TW": "限制在目前螢幕內", "en": "Clamp to current monitor"}, "kind": "geometry"},
+    {"catalog_id": "C03", "id": "control.choose_destination", "label": {"zh_TW": "選擇自主目的地", "en": "Choose autonomous destination"}, "kind": "scheduler"},
+    {"catalog_id": "C04", "id": "control.cross_monitor", "label": {"zh_TW": "跨越多個螢幕", "en": "Cross between monitors"}, "kind": "geometry"},
+    {"catalog_id": "C05", "id": "control.align_ground", "label": {"zh_TW": "對齊桌面地面", "en": "Align to desktop ground"}, "kind": "geometry"},
+    {"catalog_id": "C06", "id": "control.align_platform", "label": {"zh_TW": "對齊視窗平台", "en": "Align to a window platform"}, "kind": "geometry"},
+    {"catalog_id": "C07", "id": "control.support_moved", "label": {"zh_TW": "支撐視窗移動時重新對齊", "en": "React when support moves"}, "kind": "support_event"},
+    {"catalog_id": "C08", "id": "control.support_closed", "label": {"zh_TW": "支撐消失時開始掉落", "en": "React when support closes"}, "kind": "support_event", "next": "D01"},
+    {"catalog_id": "C09", "id": "control.idle_schedule", "label": {"zh_TW": "待機排程選擇下一動作", "en": "Choose the next idle behavior"}, "kind": "scheduler"},
+    {"catalog_id": "C10", "id": "control.safe_interrupt", "label": {"zh_TW": "安全中斷目前動作", "en": "Interrupt a behavior safely"}, "kind": "input_interrupt"}
+  ]
+}

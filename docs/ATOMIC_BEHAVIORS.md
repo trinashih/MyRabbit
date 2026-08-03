@@ -292,16 +292,21 @@ behaviors.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| C01 | User drags the whole pet to a new position | Previewed |
-| C02 | Clamp pet to the current monitor | Composable |
-| C03 | Choose an autonomous destination | Composable |
-| C04 | Cross from one monitor to another | Composable |
-| C05 | Align feet/body to desktop ground | Previewed |
-| C06 | Align body to a detected window platform | Composable |
-| C07 | React when supporting window moves | Composable |
-| C08 | React when supporting window closes | Composable |
-| C09 | Idle behavior scheduler chooses the next atom | Composable |
-| C10 | Interrupt a behavior safely for user interaction | Composable |
+| C01 | User drags the whole pet to a new position | 14/15 approved |
+| C02 | Clamp pet to the current monitor | 14/15 approved |
+| C03 | Choose an autonomous destination | 14/15 approved |
+| C04 | Cross from one monitor to another | 14/15 approved |
+| C05 | Align feet/body to desktop ground | 14/15 approved |
+| C06 | Align body to a detected window platform | 14/15 approved |
+| C07 | React when supporting window moves | 14/15 approved |
+| C08 | React when supporting window closes | 14/15 approved |
+| C09 | Idle behavior scheduler chooses the next atom | 14/15 approved |
+| C10 | Interrupt a behavior safely for user interaction | 14/15 approved |
+
+These controls do not define new character art. Side movement controlled by
+C01-C10 may use any of the four approved strict-side heads: neutral,
+happy-closed, happy-open, or wow. Expression choice is an orthogonal modifier
+and does not multiply the control atom count.
 
 ## Deliberately Excluded
 

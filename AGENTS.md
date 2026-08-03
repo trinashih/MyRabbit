@@ -349,6 +349,16 @@ When starting work, read this file first, then inspect the repository before pro
   bottom to `y=880` on the 800x900 canvas, leaving 20px of safety padding.
   Do not return to center-based ground alignment; it clipped the lower edge of
   taller props.
+- Atomic-behavior milestone 14/15 desktop controls is owner-approved. C01-C10
+  are registered in
+  `characters/companion_v1/atoms/desktop_control/index.json`; reusable geometry
+  and scheduling primitives live in `desktop_pet/desktop_control_atomic.py`.
+  The set covers dragging, monitor clamping and destination choice,
+  multi-monitor coordinates, ground/platform alignment, support movement or
+  loss, idle scheduling, and safe interruption. It intentionally reuses the
+  6/15 autonomous preview because it adds no new art. All four approved
+  strict-side heads (neutral, happy-closed, happy-open, and wow) are compatible
+  expression modifiers and must not be counted as new control behaviors.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate
