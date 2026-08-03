@@ -333,6 +333,13 @@ When starting work, read this file first, then inspect the repository before pro
   release into 8/15 D01. Angry squeezed eyes are the default interaction
   expression and the neutral/resigned face remains selectable. Body grabbing
   and tail grabbing remain explicitly excluded.
+- Atomic-behavior milestone 12/15 props and holding is owner-approved. Its
+  H01-H07 registry is `characters/companion_v1/atoms/holding/index.json` and
+  covers empty hands plus all six props on the locked 800x900 canvas. Preserve
+  per-prop foreground hand registration: general forearms for ordinary props,
+  palm-only overlays for the heart pillow, and the accepted carrot-specific
+  offsets. Do not normalize these placements. The QA carousel supports
+  left-button dragging and right-click close.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate

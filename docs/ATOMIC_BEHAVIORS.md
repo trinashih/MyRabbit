@@ -247,13 +247,18 @@ object silhouette differ.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| H01 | Three-quarter neutral, empty hands | Art ready |
-| H02 | Hold envelope | Art ready |
-| H03 | Hold coffee mug | Art ready |
-| H04 | Hold heart pillow | Art ready |
-| H05 | Hold mint Christmas bauble | Art ready |
-| H06 | Hold pink-purple glass bauble | Art ready |
-| H07 | Hold carrot | Art ready |
+| H01 | Three-quarter neutral, empty hands | 12/15 approved |
+| H02 | Hold envelope | 12/15 approved |
+| H03 | Hold coffee mug | 12/15 approved |
+| H04 | Hold heart pillow | 12/15 approved |
+| H05 | Hold mint Christmas bauble | 12/15 approved |
+| H06 | Hold pink-purple glass bauble | 12/15 approved |
+| H07 | Hold carrot | 12/15 approved |
+
+All seven states preserve the approved 800x900 registration. General props
+retain their dedicated forearm overlays, the heart pillow retains palm-only
+overlays, and the carrot retains its accepted custom vertical offsets. Do not
+normalize these hand placements across props.
 
 ## M. Generic prop seeking, pickup, and put-down
 

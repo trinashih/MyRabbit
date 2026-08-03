@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "category": "props_and_holding",
+  "layer_policy": ["tail", "body", "head", "prop", "foreground_paws"],
+  "atoms": [
+    {"catalog_id": "H01", "id": "holding.empty", "label": {"zh_TW": "四分之三空手待機", "en": "Three-quarter neutral, empty hands"}, "pose": "three_quarter_hold_props_neutral.json", "prop": null},
+    {"catalog_id": "H02", "id": "holding.envelope", "label": {"zh_TW": "抱信封", "en": "Hold envelope"}, "pose": "three_quarter_hold_envelope.json", "prop": "envelope"},
+    {"catalog_id": "H03", "id": "holding.coffee_mug", "label": {"zh_TW": "抱咖啡杯", "en": "Hold coffee mug"}, "pose": "three_quarter_hold_coffee_mug.json", "prop": "coffee_mug"},
+    {"catalog_id": "H04", "id": "holding.heart_pillow", "label": {"zh_TW": "抱愛心枕頭", "en": "Hold heart pillow"}, "pose": "three_quarter_hold_heart_pillow.json", "prop": "heart_pillow", "hand_policy": "palm_only"},
+    {"catalog_id": "H05", "id": "holding.mint_bauble", "label": {"zh_TW": "抱薄荷色聖誕球", "en": "Hold mint Christmas bauble"}, "pose": "three_quarter_hold_christmas_bauble.json", "prop": "christmas_bauble"},
+    {"catalog_id": "H06", "id": "holding.pink_glass_bauble", "label": {"zh_TW": "抱粉紫玻璃聖誕球", "en": "Hold pink-purple glass bauble"}, "pose": "three_quarter_hold_christmas_bauble_pink.json", "prop": "christmas_bauble_pink"},
+    {"catalog_id": "H07", "id": "holding.carrot", "label": {"zh_TW": "抱紅蘿蔔", "en": "Hold carrot"}, "pose": "three_quarter_hold_carrot.json", "prop": "carrot", "hand_policy": "carrot_offsets"}
+  ]
+}
