@@ -163,12 +163,61 @@ When starting work, read this file first, then inspect the repository before pro
   owner-approved. It shares the relaxed sleeping body's final dimensions and
   moves the same sleeping head down exactly 80px to `(150, 265)`. Preserve
   both sleep variants: normal-neck relaxed sleep and lowered-head deep sleep.
+- The left-ear-grab angry expression is owner-approved. Its pose is
+  `characters/companion_v1/poses/ear_grab_left_angry_squeezed_preview.json`;
+  it uses the hand-painted three-stroke
+  `eye_angry_squeezed_left_v2.png`, mirrored for the right eye, with the
+  existing round wow mouth. `desktop_pet/ear_grab_preview.py` now uses this
+  pose by default. Keep the neutral grab pose as an alternate, and do not
+  restore the rejected straight, vector-like angry-eye treatment.
+- The approved right-ear counterpart is
+  `characters/companion_v1/poses/ear_grab_right_angry_squeezed_preview.json`.
+  It is a strict mirror of the left-ear pose, including its right-ear grab
+  anchor at `[673, 72]`; do not redraw it independently.
+- Do not produce a rear-facing horizontal walk, run, or bound cycle. The owner
+  explicitly chose the existing strict-side locomotion, mirrored as needed,
+  for all ordinary left/right travel. Rear art remains limited to motion into
+  the screen and vertical departure/landing.
+- Tail grabbing has been explicitly abandoned. The front sitting pose has no
+  central visible tail, and the rotated strict-side experiment was unsuitable.
+  Do not spend further art or implementation effort on tail-grab behavior.
+- Body grabbing has also been explicitly abandoned because it requires
+  dedicated hanging limbs, body deformation, and a separate attachment point.
+  The only retained mouse-grab behavior is grabbing by one ear; prioritize
+  reusable rotation and swing physics around that ear rather than new body- or
+  tail-grab art.
+- The first platform-climb reveal is owner-approved:
+  `characters/companion_v1/poses/platform_climb_01_ears_paws_preview.json`.
+  It shows the manually cleaned paws gripping the window edge, no head, and
+  only the upper half of the established short upright ears. Use
+  `frame_01_old_ears_half_hidden_v1.png`; do not restore the newly generated
+  extra-long platform ears. The white ledge guide is preview-only.
+- `platform_climb_03_full_eyes_preview.json` is also owner-approved and is a
+  reusable peeking atomic pose. It uses the unchanged approved front-head
+  scale, horizontal ears rotated around the original locked ear-root pivots,
+  complete visible eyes and nose, hidden chin/body, and the same gripping
+  paws. Extend it through modular expression swaps rather than redrawing or
+  changing its proportions.
+- `platform_climb_04_chin_chest_preview.json` is owner-approved both as the
+  fourth climb reveal and as a reusable atomic pose. It has the unchanged
+  front-pose scale, restored relaxed drooping ears, complete mouth/chin,
+  emerging upper chest, and the same foreground gripping paws. It may support
+  window watching, greeting, idle, and cursor-response behaviors through
+  expression swaps; preserve its geometry.
+- The generic prop pickup and put-down sequence is accepted as a usable first
+  version. It uses `prop_pickup_01_notice_carrot_preview.json` through
+  `prop_pickup_03_lift_carrot_preview.json`, followed by the existing holding
+  pose; put-down reverses the sequence. Reach and lift use prop-free bodies,
+  independent prop PNGs, and foreground arm overlays. The current carrot is
+  slightly smaller on the ground; production code should retain one prop scale
+  throughout rather than generating new art.
+- `docs/ASSET_INVENTORY.md` is the concise index of available pose, animation,
+  interaction, and prop coverage.
 
 ## Next Step
-Continue art production before adding behavior code. Core side, front-fall,
-and rear vertical-jump motion now exist. The next roadmap phase is platform
-life: lying awake, sleeping, climbing from below, jumping down, and surprised
-loss of support. Separately, the old modular front `body.png` remains the
-primary round-belly mismatch; all front expressions can be fixed together by
-revising that shared body later. Do not recalibrate approved locomotion,
-ground lines, or fall/jump sequences without a named visual defect.
+Begin behavior integration using the existing art inventory. First consolidate
+autonomous locomotion, platform states, fall/recovery, ear grabbing, and
+generic prop seeking/pickup into one state machine. Do not produce more art
+speculatively; return to art only for a named defect visible during desktop
+playback. The old modular front `body.png` remains a known round-belly mismatch
+and may be revised later as one shared-body correction.

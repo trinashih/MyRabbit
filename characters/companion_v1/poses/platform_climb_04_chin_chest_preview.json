@@ -1,0 +1,38 @@
+{
+  "name": "Mint Companion — Platform Climb Chin and Chest",
+  "canvas": [1640, 760],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "emerging_character",
+      "file": "animations/platform_climb/frame_04_relaxed_ears_chin_chest_v1.png",
+      "x": 0,
+      "y": 0,
+      "width": 1640,
+      "z": 10
+    },
+    {
+      "name": "paws",
+      "file": "animations/platform_climb/frame_01_paws_layer_v1.png",
+      "x": 470,
+      "y": 0,
+      "width": 700,
+      "z": 20
+    },
+    {
+      "name": "ledge_guide",
+      "file": "animations/platform_climb/ledge_guide_wide_preview.png",
+      "x": 0,
+      "y": 0,
+      "width": 1640,
+      "z": 30
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Platform-climb chin and chest reveal preview"
+  },
+  "anchors": {
+    "ledge_y": 553
+  }
+}

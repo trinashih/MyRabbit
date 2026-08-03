@@ -1,0 +1,97 @@
+{
+  "name": "Mint Companion — Front Head Old Raised Ears",
+  "canvas": [700, 760],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "ear_left",
+      "file": "ear_upright_left.png",
+      "x": 105,
+      "y": 0,
+      "width": 220,
+      "z": 10
+    },
+    {
+      "name": "ear_right",
+      "file": "ear_upright_left.png",
+      "x": 375,
+      "y": 0,
+      "width": 220,
+      "z": 10,
+      "mirror": true
+    },
+    {
+      "name": "head",
+      "file": "head_base.png",
+      "x": 98,
+      "y": 180,
+      "width": 503,
+      "z": 20
+    },
+    {
+      "name": "blush_left",
+      "file": "blush_left.png",
+      "x": 156,
+      "y": 583,
+      "width": 90,
+      "z": 25,
+      "opacity": 0.45
+    },
+    {
+      "name": "blush_right",
+      "file": "blush_left.png",
+      "x": 454,
+      "y": 583,
+      "width": 90,
+      "z": 25,
+      "mirror": true,
+      "opacity": 0.45
+    },
+    {
+      "name": "eye_left",
+      "file": "eye_normal_left.png",
+      "x": 180,
+      "y": 481,
+      "width": 120,
+      "z": 30
+    },
+    {
+      "name": "eye_right",
+      "file": "eye_normal_left.png",
+      "x": 399,
+      "y": 481,
+      "width": 120,
+      "z": 30,
+      "mirror": true
+    },
+    {
+      "name": "pupil_left",
+      "file": "pupil_left.png",
+      "x": 223,
+      "y": 505,
+      "width": 68,
+      "z": 40
+    },
+    {
+      "name": "pupil_right",
+      "file": "pupil_left.png",
+      "x": 409,
+      "y": 505,
+      "width": 68,
+      "z": 40,
+      "mirror": true
+    },
+    {
+      "name": "mouth",
+      "file": "mouth_closed.png",
+      "x": 300,
+      "y": 597,
+      "width": 101,
+      "z": 50
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Raised-ear selection reference"
+  }
+}

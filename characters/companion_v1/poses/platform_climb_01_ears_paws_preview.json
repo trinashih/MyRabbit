@@ -1,0 +1,38 @@
+{
+  "name": "Mint Companion — Platform Climb Ears and Paws Draft",
+  "canvas": [700, 700],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "half_hidden_ears",
+      "file": "animations/platform_climb/frame_01_old_ears_half_hidden_v1.png",
+      "x": 0,
+      "y": 0,
+      "width": 700,
+      "z": 10
+    },
+    {
+      "name": "paws",
+      "file": "animations/platform_climb/frame_01_paws_layer_v1.png",
+      "x": 0,
+      "y": 0,
+      "width": 700,
+      "z": 20
+    },
+    {
+      "name": "ledge_guide",
+      "file": "animations/platform_climb/ledge_guide_preview.png",
+      "x": 0,
+      "y": 0,
+      "width": 700,
+      "z": 30
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Platform-climb art comparison draft"
+  },
+  "anchors": {
+    "ledge_y": 553
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Mint Companion — Prop Pickup 03 Lift Carrot Preview",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/prop_pickup/frame_03_lift_generic_body_v1.png",
+      "x": 135,
+      "y": 450,
+      "width": 530,
+      "z": 10
+    },
+    {
+      "name": "prop",
+      "file": "props/carrot_v1.png",
+      "x": 300,
+      "y": 545,
+      "width": 200,
+      "z": 20
+    },
+    {
+      "name": "foreground_arms",
+      "file": "animations/prop_pickup/frame_03_lift_generic_arms_v1.png",
+      "x": 135,
+      "y": 450,
+      "width": 530,
+      "z": 30
+    },
+    {
+      "name": "head",
+      "file": "three_quarter_heads/neutral.png",
+      "x": 153,
+      "y": 98,
+      "width": 560,
+      "z": 40,
+      "rotation_degrees": 1.0
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Carrot pickup lift-stage preview"
+  }
+}

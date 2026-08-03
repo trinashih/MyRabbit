@@ -1,0 +1,102 @@
+{
+  "name": "Mint Companion — Approved Front Sit with Horizontal Ears",
+  "canvas": [1640, 760],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "body.png",
+      "x": 564,
+      "y": 360,
+      "width": 512,
+      "z": 10
+    },
+    {
+      "name": "horizontal_ears",
+      "file": "animations/platform_climb/front_reference_horizontal_ears_v1.png",
+      "x": 0,
+      "y": 0,
+      "width": 1640,
+      "z": 20
+    },
+    {
+      "name": "head",
+      "file": "head_base.png",
+      "x": 590,
+      "y": 40,
+      "width": 460,
+      "z": 30
+    },
+    {
+      "name": "blush_left",
+      "file": "blush_left.png",
+      "x": 643,
+      "y": 408,
+      "width": 82,
+      "z": 35,
+      "opacity": 0.45
+    },
+    {
+      "name": "blush_right",
+      "file": "blush_left.png",
+      "x": 915,
+      "y": 408,
+      "width": 82,
+      "z": 35,
+      "mirror": true,
+      "opacity": 0.45
+    },
+    {
+      "name": "eye_left",
+      "file": "eye_normal_left.png",
+      "x": 665,
+      "y": 315,
+      "width": 110,
+      "z": 40
+    },
+    {
+      "name": "eye_right",
+      "file": "eye_normal_left.png",
+      "x": 865,
+      "y": 315,
+      "width": 110,
+      "z": 40,
+      "mirror": true
+    },
+    {
+      "name": "pupil_left",
+      "file": "pupil_left.png",
+      "x": 704,
+      "y": 337,
+      "width": 62,
+      "z": 50
+    },
+    {
+      "name": "pupil_right",
+      "file": "pupil_left.png",
+      "x": 874,
+      "y": 337,
+      "width": 62,
+      "z": 50,
+      "mirror": true
+    },
+    {
+      "name": "mouth",
+      "file": "mouth_closed.png",
+      "x": 774,
+      "y": 421,
+      "width": 92,
+      "z": 60
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Exact approved front-pose proportion reference"
+  },
+  "anchors": {
+    "head_pivot": [820, 402],
+    "eye_left_center": [720, 377],
+    "eye_right_center": [920, 377],
+    "mouth_center": [820, 432]
+  }
+}

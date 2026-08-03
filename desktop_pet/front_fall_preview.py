@@ -54,7 +54,11 @@ class FrontFallPreview(QWidget):
 
         self._drag_offset: QPoint | None = None
         self._frame_index = 0
-        self._pixmaps = tuple(self._load_pixmap(frame.filename, width) for frame in FRAMES)
+        reference_width = self._visible_width(FRAMES[3].filename)
+        frame_scale = width / reference_width
+        self._pixmaps = tuple(
+            self._load_pixmap(frame.filename, frame_scale) for frame in FRAMES
+        )
         self._window_width = max(pixmap.width() for pixmap in self._pixmaps) + 24
 
         screen = QApplication.primaryScreen()
@@ -78,7 +82,16 @@ class FrontFallPreview(QWidget):
         self._show_frame()
 
     @staticmethod
-    def _load_pixmap(filename: str, width: int) -> QPixmap:
+    def _visible_width(filename: str) -> int:
+        with Image.open(FRAME_DIR / filename) as source:
+            image = source.convert("RGBA")
+        alpha_bounds = image.getchannel("A").getbbox()
+        if alpha_bounds is None:
+            raise ValueError(f"Frame has no visible pixels: {filename}")
+        return alpha_bounds[2] - alpha_bounds[0]
+
+    @staticmethod
+    def _load_pixmap(filename: str, scale: float) -> QPixmap:
         with Image.open(FRAME_DIR / filename) as source:
             image = source.convert("RGBA")
         alpha_bounds = image.getchannel("A").getbbox()
@@ -86,8 +99,10 @@ class FrontFallPreview(QWidget):
             raise ValueError(f"Frame has no visible pixels: {filename}")
         image = image.crop(alpha_bounds)
         pixmap = QPixmap.fromImage(ImageQt(image))
-        return pixmap.scaledToWidth(
-            width,
+        return pixmap.scaled(
+            round(image.width * scale),
+            round(image.height * scale),
+            Qt.AspectRatioMode.KeepAspectRatio,
             Qt.TransformationMode.SmoothTransformation,
         )
 
@@ -136,7 +151,12 @@ class FrontFallPreview(QWidget):
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--width", type=int, default=430, help="Displayed sprite width.")
+    parser.add_argument(
+        "--width",
+        type=int,
+        default=430,
+        help="Displayed width of the first-contact reference frame.",
+    )
     return parser
 
 

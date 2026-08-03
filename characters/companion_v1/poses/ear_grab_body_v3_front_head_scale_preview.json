@@ -1,0 +1,110 @@
+{
+  "name": "Mint Companion — Ear Grab Hanging Body V3 Scale Preview",
+  "canvas": [1100, 1500],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "hanging_body",
+      "file": "animations/ear_grab/body_front_hanging_v3_three_toes.png",
+      "x": 200,
+      "y": 400,
+      "width": 700,
+      "z": 10
+    },
+    {
+      "name": "ear_left",
+      "file": "ear_droop_left.png",
+      "x": 240,
+      "y": 202,
+      "width": 230,
+      "z": 20
+    },
+    {
+      "name": "ear_right",
+      "file": "ear_droop_left.png",
+      "x": 630,
+      "y": 202,
+      "width": 230,
+      "z": 20,
+      "mirror": true
+    },
+    {
+      "name": "head",
+      "file": "head_base.png",
+      "x": 320,
+      "y": 80,
+      "width": 460,
+      "z": 30
+    },
+    {
+      "name": "blush_left",
+      "file": "blush_left.png",
+      "x": 373,
+      "y": 448,
+      "width": 82,
+      "z": 35,
+      "opacity": 0.45
+    },
+    {
+      "name": "blush_right",
+      "file": "blush_left.png",
+      "x": 645,
+      "y": 448,
+      "width": 82,
+      "z": 35,
+      "mirror": true,
+      "opacity": 0.45
+    },
+    {
+      "name": "eye_left",
+      "file": "eye_normal_left.png",
+      "x": 395,
+      "y": 355,
+      "width": 110,
+      "z": 40
+    },
+    {
+      "name": "eye_right",
+      "file": "eye_normal_left.png",
+      "x": 595,
+      "y": 355,
+      "width": 110,
+      "z": 40,
+      "mirror": true
+    },
+    {
+      "name": "pupil_left",
+      "file": "pupil_left.png",
+      "x": 434,
+      "y": 377,
+      "width": 62,
+      "z": 50
+    },
+    {
+      "name": "pupil_right",
+      "file": "pupil_left.png",
+      "x": 604,
+      "y": 377,
+      "width": 62,
+      "z": 50,
+      "mirror": true
+    },
+    {
+      "name": "mouth",
+      "file": "mouth_closed.png",
+      "x": 504,
+      "y": 461,
+      "width": 92,
+      "z": 60
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Hanging-body scale and proportion review before ear-grab rigging"
+  },
+  "anchors": {
+    "head_pivot": [550, 442],
+    "ear_left_pivot": [436, 244],
+    "ear_right_pivot": [664, 244]
+  }
+}

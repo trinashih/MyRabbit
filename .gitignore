@@ -12,6 +12,10 @@ assets/cleaned/*
 assets/parts/*
 assets/sprites/*
 !assets/original/.gitkeep
+!assets/original/prop_pickup/
+assets/original/prop_pickup/*
+!assets/original/prop_pickup/frame_02_reach_generic_chroma.png
+!assets/original/prop_pickup/frame_03_lift_generic_chroma.png
 !assets/cleaned/.gitkeep
 !assets/parts/.gitkeep
 !assets/parts/companion_v1/
@@ -19,3 +23,5 @@ assets/sprites/*
 !assets/sprites/.gitkeep
 .pytest-tmp-*/
 .pytest_tmp_*/
+/.pytest_tmp/
+/tmp/

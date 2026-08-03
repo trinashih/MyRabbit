@@ -188,6 +188,30 @@ distance removal damaged the pink cheeks and paw pads, so approved previews use
 `desktop_pet/front_fall_preview.py`; the GIF builder is
 `tools/build_front_fall_preview.py`.
 
+All front-fall frames must use one shared source-pixel scale. Do not normalize
+each frame to the same visible bounding-box width: the impact and recovery
+poses spread horizontally, and width normalization makes their heads visibly
+smaller. The first-contact frame is the display-size calibration reference;
+later, wider silhouettes retain the same scale and are allowed to occupy more
+screen width.
+
+## Ear-grab expression
+
+The approved left-ear-grab expression is
+`characters/companion_v1/poses/ear_grab_left_angry_squeezed_preview.json`.
+It uses `eye_angry_squeezed_left_v2.png` for the left eye and mirrors the same
+asset for the right eye. The eye is a soft watercolor three-stroke squeeze:
+two curved diagonals and one short middle stroke, loosely forming `>` on the
+left and `<` on the right. Pair it with `expressions/mouth_wow_v2.png`.
+Preserve its hand-painted, slightly imperfect line quality; do not replace it
+with straight vector-like strokes. The earlier neutral grab pose remains
+available but is not the default interactive expression.
+
+The right-ear counterpart is a strict horizontal mirror:
+`characters/companion_v1/poses/ear_grab_right_angry_squeezed_preview.json`.
+Its grab anchor is `[673, 72]`, mirrored from the left pose's `[427, 72]`.
+Do not redraw or independently resize the right-ear version.
+
 ## Approved Rear Vertical Jump
 
 The approved rear-facing vertical jump assets live under:
@@ -291,9 +315,73 @@ relaxed sleeping pose, but lowers the sleeping head by exactly 80px to
 `(150, 265)`. This is the chin-lowered deep-sleep state. Do not replace the
 normal-neck relaxed sleeping pose with it; both are intentionally retained.
 
+## Approved Platform Climb First Reveal
+
+The approved first frame for climbing upward from behind a window is:
+
+- `characters/companion_v1/poses/platform_climb_01_ears_paws_preview.json`
+
+It uses the established short upright-ear asset `ear_upright_left.png`, not
+the newly generated extra-long platform ears. Both ears are lowered so only
+approximately their upper half appears above the platform. The head remains
+fully hidden. The two manually cleaned paws grip the platform edge, with the
+preview guide crossing approximately halfway through each paw.
+
+The reproducible clipped ear layer is:
+
+- `assets/parts/companion_v1/animations/platform_climb/frame_01_old_ears_half_hidden_v1.png`
+
+The platform guide is preview-only. Production rendering must use the detected
+application-window edge and clip all art below it.
+
+The approved third reveal frame is:
+
+- `characters/companion_v1/poses/platform_climb_03_full_eyes_preview.json`
+
+It retains the approved front-head dimensions and uses the original drooping
+ears rotated around their locked root pivots at `(206, 204)` and `(434, 204)`.
+The widened canvas does not scale the character. The head is raised enough to
+show the complete eyes and nose while the chin, mouth, and body remain behind
+the platform; the cleaned paws keep gripping the same edge.
+
+Treat this as a reusable peeking atomic pose, not only as one climb frame.
+Preserve its head size, horizontal-ear pivots, reveal height, paws, and ledge
+alignment. Alternate eye, pupil, blush, and mouth layers may create observing,
+surprised, puzzled, delighted, wary, or other expression-driven behaviors.
+
+The approved fourth reveal frame is:
+
+- `characters/companion_v1/poses/platform_climb_04_chin_chest_preview.json`
+
+It restores the approved relaxed drooping ears, exposes the complete mouth and
+chin, begins revealing the upper chest, and keeps the cleaned paws gripping
+the same platform edge in the foreground. It is also an approved reusable
+atomic pose for leaning over a window, watching the user, greeting, idling, or
+responding to the cursor. Preserve its original front-pose scale, relaxed-ear
+placement, reveal height, and paw/ledge alignment; expression layers may vary.
+
 ## Naming
 
 - Version generated revisions with `_v1`, `_v2`, and so on.
 - Never overwrite an earlier generated revision during visual iteration.
 - Pose JSON names describe view, state, expression, and mirrored status.
 - Keep reusable character art under `assets/parts/companion_v1/`.
+
+## Generic Prop Pickup and Put-down
+
+The accepted first-pass sequence uses:
+
+- `prop_pickup_01_notice_carrot_preview.json`;
+- `prop_pickup_02_reach_carrot_preview.json`;
+- `prop_pickup_03_lift_carrot_preview.json`;
+- the existing approved prop-holding pose.
+
+Put-down plays the lift and reach stages in reverse. Reach and lift are
+composable: a prop-free body is behind the existing transparent prop PNG, and
+the extracted foreground arms are above it. Preserve the layer order: body,
+prop, foreground arms, head.
+
+The current carrot preview is slightly smaller on the ground than when held.
+This is a placement-scale issue, not an art requirement. Production behavior
+must select one per-prop scale and retain it through notice, reach, lift,
+holding, and put-down. Do not bake props into new body images.

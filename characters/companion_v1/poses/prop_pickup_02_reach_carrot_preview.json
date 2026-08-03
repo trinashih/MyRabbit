@@ -1,0 +1,44 @@
+{
+  "name": "Mint Companion — Prop Pickup 02 Reach Carrot Preview",
+  "canvas": [800, 900],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "animations/prop_pickup/frame_02_reach_generic_body_v1.png",
+      "x": 135,
+      "y": 430,
+      "width": 530,
+      "z": 10
+    },
+    {
+      "name": "prop",
+      "file": "props/carrot_v1.png",
+      "x": 300,
+      "y": 675,
+      "width": 200,
+      "z": 20
+    },
+    {
+      "name": "foreground_arms",
+      "file": "animations/prop_pickup/frame_02_reach_generic_arms_v1.png",
+      "x": 135,
+      "y": 430,
+      "width": 530,
+      "z": 30
+    },
+    {
+      "name": "head",
+      "file": "three_quarter_heads/neutral.png",
+      "x": 150,
+      "y": 128,
+      "width": 560,
+      "z": 40,
+      "rotation_degrees": 2.5
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Carrot pickup reach-stage preview"
+  }
+}

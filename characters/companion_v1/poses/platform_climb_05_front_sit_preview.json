@@ -1,0 +1,117 @@
+{
+  "name": "Mint Companion — Platform Climb Front Sit",
+  "canvas": [1640, 1000],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "body",
+      "file": "body.png",
+      "x": 564,
+      "y": 440,
+      "width": 512,
+      "z": 10
+    },
+    {
+      "name": "ear_left",
+      "file": "ear_droop_left.png",
+      "x": 510,
+      "y": 242,
+      "width": 230,
+      "z": 20
+    },
+    {
+      "name": "ear_right",
+      "file": "ear_droop_left.png",
+      "x": 900,
+      "y": 242,
+      "width": 230,
+      "z": 20,
+      "mirror": true
+    },
+    {
+      "name": "head",
+      "file": "head_base.png",
+      "x": 590,
+      "y": 120,
+      "width": 460,
+      "z": 30
+    },
+    {
+      "name": "blush_left",
+      "file": "blush_left.png",
+      "x": 643,
+      "y": 488,
+      "width": 82,
+      "z": 35,
+      "opacity": 0.45
+    },
+    {
+      "name": "blush_right",
+      "file": "blush_left.png",
+      "x": 915,
+      "y": 488,
+      "width": 82,
+      "z": 35,
+      "mirror": true,
+      "opacity": 0.45
+    },
+    {
+      "name": "eye_left",
+      "file": "eye_normal_left.png",
+      "x": 665,
+      "y": 395,
+      "width": 110,
+      "z": 40
+    },
+    {
+      "name": "eye_right",
+      "file": "eye_normal_left.png",
+      "x": 865,
+      "y": 395,
+      "width": 110,
+      "z": 40,
+      "mirror": true
+    },
+    {
+      "name": "pupil_left",
+      "file": "pupil_left.png",
+      "x": 704,
+      "y": 417,
+      "width": 62,
+      "z": 50
+    },
+    {
+      "name": "pupil_right",
+      "file": "pupil_left.png",
+      "x": 874,
+      "y": 417,
+      "width": 62,
+      "z": 50,
+      "mirror": true
+    },
+    {
+      "name": "mouth",
+      "file": "mouth_closed.png",
+      "x": 774,
+      "y": 501,
+      "width": 92,
+      "z": 60
+    },
+    {
+      "name": "ledge_guide",
+      "file": "animations/platform_climb/ledge_guide_sitting_preview.png",
+      "x": 0,
+      "y": 0,
+      "width": 1640,
+      "z": 70
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Platform-climb seated completion preview"
+  },
+  "anchors": {
+    "ledge_y": 830,
+    "ground_y": 840
+  }
+}

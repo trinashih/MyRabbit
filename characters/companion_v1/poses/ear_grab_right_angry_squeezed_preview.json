@@ -1,0 +1,96 @@
+{
+  "name": "Mint Companion — Right Ear Grab Angry Squeezed Preview",
+  "canvas": [1100, 1700],
+  "parts_dir": "../../../assets/parts/companion_v1",
+  "parts": [
+    {
+      "name": "hanging_body",
+      "file": "animations/ear_grab/body_front_hanging_v3_three_toes.png",
+      "x": 200,
+      "y": 600,
+      "width": 700,
+      "z": 10,
+      "mirror": true
+    },
+    {
+      "name": "ear_right",
+      "file": "animations/grabbing/left_ear_grab_rotated_from_droop_v1.png",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "z": 20,
+      "mirror": true
+    },
+    {
+      "name": "ear_left",
+      "file": "ear_droop_left.png",
+      "x": 240,
+      "y": 402,
+      "width": 230,
+      "z": 20
+    },
+    {
+      "name": "head",
+      "file": "head_base.png",
+      "x": 320,
+      "y": 280,
+      "width": 460,
+      "z": 30,
+      "mirror": true
+    },
+    {
+      "name": "blush_left",
+      "file": "blush_left.png",
+      "x": 373,
+      "y": 648,
+      "width": 82,
+      "z": 35,
+      "opacity": 0.62
+    },
+    {
+      "name": "blush_right",
+      "file": "blush_left.png",
+      "x": 645,
+      "y": 648,
+      "width": 82,
+      "z": 35,
+      "mirror": true,
+      "opacity": 0.62
+    },
+    {
+      "name": "eye_left",
+      "file": "eye_angry_squeezed_left_v2.png",
+      "x": 385,
+      "y": 566,
+      "width": 126,
+      "z": 40
+    },
+    {
+      "name": "eye_right",
+      "file": "eye_angry_squeezed_left_v2.png",
+      "x": 589,
+      "y": 566,
+      "width": 126,
+      "z": 40,
+      "mirror": true
+    },
+    {
+      "name": "mouth",
+      "file": "expressions/mouth_wow_v2.png",
+      "x": 524,
+      "y": 648,
+      "width": 52,
+      "z": 60
+    }
+  ],
+  "interaction": {
+    "mouse_tracking": false,
+    "reason": "Approved angry expression mirrored for right-ear grabbing"
+  },
+  "anchors": {
+    "head_pivot": [550, 642],
+    "ear_left_pivot": [436, 444],
+    "ear_right_pivot": [664, 444],
+    "right_ear_grab_point": [673, 72]
+  }
+}
