@@ -120,18 +120,23 @@ uses strict-side movement.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| M01 | Sit to movement transition, facing left | Previewed |
-| M02 | Sit to movement transition, facing right | Composable |
-| M03 | Small trot in place, facing left | Previewed |
-| M04 | Small trot in place, facing right | Previewed |
-| M05 | Travel left with small trot | Previewed |
-| M06 | Travel right with small trot | Previewed |
-| M07 | Movement to sit transition, facing left | Previewed |
-| M08 | Movement to sit transition, facing right | Composable |
-| M09 | Autonomous patrol left | Previewed |
-| M10 | Autonomous patrol right | Previewed |
-| M11 | Stop at left screen edge and turn | Previewed |
-| M12 | Stop at right screen edge and turn | Previewed |
+| M01 | Sit to movement transition, facing left | 6/15 approved |
+| M02 | Sit to movement transition, facing right | 6/15 approved |
+| M03 | Small trot in place, facing left | 6/15 approved |
+| M04 | Small trot in place, facing right | 6/15 approved |
+| M05 | Travel left with small trot | 6/15 approved |
+| M06 | Travel right with small trot | 6/15 approved |
+| M07 | Movement to sit transition, facing left | 6/15 approved |
+| M08 | Movement to sit transition, facing right | 6/15 approved |
+| M09 | Autonomous patrol left | 6/15 approved |
+| M10 | Autonomous patrol right | 6/15 approved |
+| M11 | Stop at left screen edge and turn | 6/15 approved |
+| M12 | Stop at right screen edge and turn | 6/15 approved |
+
+All M01-M12 states accept the four existing matched strict-side head
+expressions: neutral, happy with closed eyes, happy with open mouth, and wow.
+These are orthogonal expression modifiers and do not create additional atomic
+behavior IDs.
 
 ## G. Side jumping
 

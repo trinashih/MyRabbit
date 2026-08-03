@@ -282,6 +282,16 @@ When starting work, read this file first, then inspect the repository before pro
   sequences. Rear frames remain unchanged. Only the approved side-sit frame is
   translated down by 63 px inside the sequence so all frames share the rear
   ground line; never scale the approved poses to fake alignment.
+- Atomic-behavior milestone 6/15 ground locomotion is owner-approved. The
+  authoritative registry is `characters/companion_v1/atoms/ground/index.json`
+  and contains M01-M12: sit/move transitions, in-place trot, directional
+  travel, patrol, and both screen-edge turns. All use the unified 900x900
+  canvas and approved `y=830` ground line. The four existing strict-side heads
+  (neutral, happy closed-eye, happy open-mouth, and wow) are all retained as
+  interchangeable locomotion expression modifiers in
+  `characters/companion_v1/modifiers/ground_expressions.json`; they do not
+  multiply the twelve atomic IDs. The neck-fur overlay remains mandatory when
+  swapping these complete heads.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate

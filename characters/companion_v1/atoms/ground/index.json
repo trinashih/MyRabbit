@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "category": "ground_locomotion",
+  "modifiers": "../../modifiers/ground_expressions.json",
+  "atoms": [
+    "m01_sit_to_move_left.json",
+    "m02_sit_to_move_right.json",
+    "m03_trot_in_place_left.json",
+    "m04_trot_in_place_right.json",
+    "m05_travel_left.json",
+    "m06_travel_right.json",
+    "m07_move_to_sit_left.json",
+    "m08_move_to_sit_right.json",
+    "m09_patrol_left.json",
+    "m10_patrol_right.json",
+    "m11_left_edge_turn.json",
+    "m12_right_edge_turn.json"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "category": "ground_expression_modifiers",
+  "default": "neutral",
+  "expressions": {
+    "neutral": {
+      "label": {"zh_TW": "普通", "en": "Neutral"},
+      "head": "side_heads/neutral.png",
+      "recommended": true
+    },
+    "happy_closed": {
+      "label": {"zh_TW": "閉眼笑", "en": "Happy, eyes closed"},
+      "head": "side_heads/happy_closed.png",
+      "recommended": false,
+      "usage": "brief joy or blink accent"
+    },
+    "happy_open": {
+      "label": {"zh_TW": "張嘴笑", "en": "Happy, mouth open"},
+      "head": "side_heads/happy_open.png",
+      "recommended": true
+    },
+    "wow": {
+      "label": {"zh_TW": "驚訝", "en": "Surprised"},
+      "head": "side_heads/wow.png",
+      "recommended": true
+    }
+  },
+  "neck_overlay": "side_heads/neck_fur_overlay_warm_v1.png",
+  "policy": "Expression is orthogonal to M01-M12 and does not multiply atom IDs."
+}
