@@ -1,0 +1,14 @@
+{
+  "id": "side_jump.platform_down.left",
+  "catalog_id": "J07",
+  "label": {"zh_TW": "面向左從平台跳下", "en": "Jump down from platform toward left"},
+  "facing": "left",
+  "render": {
+    "poses": ["../../poses/side_full_sit_neutral.json", "../../poses/side_jump_01_anticipation_preview.json", "../../poses/side_jump_02_takeoff_preview.json", "../../poses/side_jump_03_airborne_preview.json", "../../poses/side_jump_04_descent_preview.json", "../../poses/side_jump_05_landing_preview.json", "../../poses/side_full_sit_neutral.json"],
+    "mirror": false,
+    "frame_ms": [350, 180, 110, 180, 130, 220, 350],
+    "offset_x": [0, 0, -28, -76, -126, -155, -155],
+    "offset_y": [-180, -180, -215, -175, -65, 0, 0]
+  },
+  "runtime": {"loop": false, "start_level": "platform", "end_level": "ground"}
+}

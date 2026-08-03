@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "category": "side_jumping",
+  "modifiers": "../../modifiers/ground_expressions.json",
+  "atoms": [
+    "j01_jump_in_place_left.json",
+    "j02_jump_in_place_right.json",
+    "j03_travel_jump_left.json",
+    "j04_travel_jump_right.json",
+    "j05_platform_up_left.json",
+    "j06_platform_up_right.json",
+    "j07_platform_down_left.json",
+    "j08_platform_down_right.json"
+  ]
+}

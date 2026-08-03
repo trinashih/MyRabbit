@@ -142,17 +142,20 @@ behavior IDs.
 
 | ID | Atomic behavior | Status |
 | --- | --- | --- |
-| J01 | Full side jump in place, facing left | Previewed |
-| J02 | Full side jump in place, facing right | Composable |
-| J03 | Travel left with side jump | Composable |
-| J04 | Travel right with side jump | Composable |
-| J05 | Jump up onto a platform from the left-facing side | Composable |
-| J06 | Jump up onto a platform from the right-facing side | Composable |
-| J07 | Jump down from a platform toward the left | Composable |
-| J08 | Jump down from a platform toward the right | Composable |
+| J01 | Full side jump in place, facing left | 7/15 approved |
+| J02 | Full side jump in place, facing right | 7/15 approved |
+| J03 | Travel left with side jump | 7/15 approved |
+| J04 | Travel right with side jump | 7/15 approved |
+| J05 | Jump up onto a platform from the left-facing side | 7/15 approved |
+| J06 | Jump up onto a platform from the right-facing side | 7/15 approved |
+| J07 | Jump down from a platform toward the left | 7/15 approved |
+| J08 | Jump down from a platform toward the right | 7/15 approved |
 
 The same six-stage body clip is moved along different physics trajectories;
 these are distinct state-machine atoms but do not require new pictures.
+The four strict-side heads (neutral, happy closed-eye, happy open-mouth, and
+wow) are reusable expression modifiers across J01-J08 and do not create new
+atomic IDs.
 
 ## H. Front falling and landing
 

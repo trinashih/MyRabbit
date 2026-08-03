@@ -292,6 +292,14 @@ When starting work, read this file first, then inspect the repository before pro
   `characters/companion_v1/modifiers/ground_expressions.json`; they do not
   multiply the twelve atomic IDs. The neck-fur overlay remains mandatory when
   swapping these complete heads.
+- Atomic-behavior milestone 7/15 strict-side jumping is owner-approved. The
+  authoritative J01-J08 registry is
+  `characters/companion_v1/atoms/side_jump/index.json`. It reuses the approved
+  side-jump art for in-place, directional travel, platform-up, and
+  platform-down trajectories in both directions; no jump art is redrawn.
+  The same four strict-side heads used by 6/15 are valid orthogonal expression
+  modifiers, with their original per-frame head rotations and mandatory neck
+  overlay preserved.
 
 ## Next Step
 Begin behavior integration using the existing art inventory. First consolidate

@@ -1,0 +1,14 @@
+{
+  "id": "side_jump.travel.right",
+  "catalog_id": "J04",
+  "label": {"zh_TW": "向右位移跳躍", "en": "Travel right with side jump"},
+  "facing": "right",
+  "render": {
+    "poses": ["../../poses/side_full_sit_neutral.json", "../../poses/side_jump_01_anticipation_preview.json", "../../poses/side_jump_02_takeoff_preview.json", "../../poses/side_jump_03_airborne_preview.json", "../../poses/side_jump_04_descent_preview.json", "../../poses/side_jump_05_landing_preview.json", "../../poses/side_full_sit_neutral.json"],
+    "mirror": true,
+    "frame_ms": [350, 180, 110, 180, 130, 220, 350],
+    "offset_x": [0, 0, 32, 96, 158, 190, 190],
+    "offset_y": [0, 0, -28, -145, -72, 0, 0]
+  },
+  "runtime": {"loop": false, "start_level": "ground", "end_level": "ground"}
+}
