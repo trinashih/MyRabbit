@@ -274,7 +274,7 @@ These behaviors accept a prop identifier. They are not redrawn once per prop.
 | O06 | Reach toward a prop | 13/15 approved |
 | O07 | Lift a prop | 13/15 approved |
 | O08 | Transition into the matching hold state | 13/15 approved |
-| O09 | Carry a prop with whole-body bounce | 13/15 approved |
+| O09 | Hold or display a prop while stationary | 13/15 approved |
 | O10 | Lower a prop | 13/15 approved |
 | O11 | Release/put down a prop | 13/15 approved |
 | O12 | Return from prop interaction to idle | 13/15 approved |
@@ -283,7 +283,8 @@ The prop must retain one scale from ground placement through pickup, holding,
 and put-down. All six approved props reuse the same interaction skeleton and
 substitute their matching H02-H07 prop width. Grounded stages align the prop
 bottom to `y=880` on the 800x900 canvas, retaining 20px of safety padding so
-no prop is clipped.
+no prop is clipped. O09 forbids locomotion: the prop must be put down through
+O10-O11 before any walking, trotting, jumping, climbing, or monitor crossing.
 
 ## N. General desktop control atoms
 

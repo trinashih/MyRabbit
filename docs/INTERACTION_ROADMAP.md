@@ -15,8 +15,10 @@ to rabbit, cat, or dog locomotion.
 - Fast travel uses continuous rabbit-like bounds.
 - Jumping onto a window or crossing a gap uses one large jump.
 - A frightened escape uses fast rabbit-like bounding.
-- While carrying an object, the first implementation may use small hops or
-  whole-body bouncing instead of a dedicated carrying walk cycle.
+- Prop holding is stationary in the current implementation. The pet must put
+  an object down before walking, trotting, jumping, climbing, or changing
+  monitors. Do not simulate carrying with hops or whole-body bounce unless a
+  compatible carrying locomotion set is explicitly approved later.
 - Left-facing side animation is mirrored for right-facing movement.
 
 Walking and hopping are both intentional. The character should not hop for
@@ -145,9 +147,9 @@ Props may exist as virtual objects at desktop positions. The character may:
 4. walk or hop to it;
 5. inspect it;
 6. pick it up;
-7. hold or carry it;
-8. move to a preferred place;
-9. put it down or play with it.
+7. hold or display it while stationary;
+8. put it down;
+9. move elsewhere only after its hands are empty.
 
 Existing props include:
 
@@ -158,9 +160,9 @@ Existing props include:
 - pink-purple glass Christmas bauble;
 - carrot.
 
-The first carrying implementation may reuse the approved holding pose with
-whole-body bounce. Do not immediately create a complete walk cycle for every
-prop.
+The approved holding poses are stationary. No carrying movement is currently
+legal, and the local scheduler, LLM layer, and MCP-driven plans must all put
+the prop down before movement.
 
 ## View Requirements
 
@@ -273,7 +275,7 @@ Body grabbing and tail grabbing are intentionally excluded.
 - approach;
 - inspection;
 - pickup;
-- holding/carrying;
+- stationary holding/display;
 - putting down.
 
 ## Approximate Art Budget

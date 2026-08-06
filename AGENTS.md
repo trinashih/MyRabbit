@@ -366,12 +366,28 @@ When starting work, read this file first, then inspect the repository before pro
   `desktop_pet/unified_runtime_preview.py` is a QA path only; do not treat its
   arbitrary idle/movement/carrot/platform/fall order as intended autonomous
   behavior or character storytelling.
+- The agreed post-art architecture is recorded in
+  `docs/LLM_PERSONALITY_ARCHITECTURE.md`. The companion must live autonomously
+  without an LLM through local time, personality, needs, recent history, and
+  world-state scoring. An optional replaceable LLM layer may plan and converse,
+  while Jira, GitHub, Outlook, Teams, and future MCP tools remain behind a
+  permission, confirmation, audit, and prompt-injection safety gateway.
+  Personality affects tone and behavior preference but never permissions.
+- Prop holding is now strictly stationary. The pet must put down any held prop
+  before walking, trotting, jumping, climbing, falling intentionally, or
+  crossing monitors. The earlier whole-body-bounce carrying allowance is
+  superseded. Do not add carrying behavior without approved compatible art.
+- Runtime display scaling is shrink-only. Calculate target visible height from
+  the current monitor's available logical work area:
+  `min(380px, work_area_height * 0.30)`, exclude transparent canvas padding,
+  and cap runtime scale at `1.0`. Never enlarge source art. Preserve per-group
+  visual calibration and interpolate smoothly when moving across monitors.
 
 ## Next Step
-Replace the QA-only fixed sequence with an event-driven scheduler over the
-unified state machine. Integrate actual window/platform discovery and
-multi-monitor destinations, then calibrate one runtime display scale per
-approved group without resizing source art. Do not produce more art
-speculatively; return to art only for a named defect visible during desktop
-playback. The old modular front `body.png` remains a known round-belly mismatch
-and may be revised later as one shared-body correction.
+First turn `docs/LLM_PERSONALITY_ARCHITECTURE.md` into capability, personality,
+dynamic-state, scheduler, LLM-tool, and MCP-policy schemas. Build the offline
+time- and personality-driven autonomous-life version before connecting an LLM.
+Then add one replaceable model adapter and one read-only MCP integration.
+Implement shrink-only per-monitor display calibration without resizing source
+art. Do not produce more art speculatively; return to art only for a named
+defect visible during desktop playback.

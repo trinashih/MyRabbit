@@ -22,7 +22,7 @@
     {"catalog_id": "O06", "id": "prop.reach", "label": {"zh_TW": "伸手拿道具", "en": "Reach toward a prop"}, "kind": "pose", "pose": "prop_pickup_02_reach_carrot_preview.json", "next": "O07"},
     {"catalog_id": "O07", "id": "prop.lift", "label": {"zh_TW": "抬起道具", "en": "Lift a prop"}, "kind": "pose", "pose": "prop_pickup_03_lift_carrot_preview.json", "next": "O08"},
     {"catalog_id": "O08", "id": "prop.enter_hold", "label": {"zh_TW": "進入對應抱持姿勢", "en": "Enter matching hold state"}, "kind": "delegated", "uses": "hold_atom_by_prop", "next": "O09"},
-    {"catalog_id": "O09", "id": "prop.carry", "label": {"zh_TW": "抱著道具移動", "en": "Carry with whole-body bounce"}, "kind": "motion_modifier", "uses": "holding_atom_translation_and_bounce"},
+    {"catalog_id": "O09", "id": "prop.hold_display", "label": {"zh_TW": "原地抱著或展示道具", "en": "Hold or display a prop while stationary"}, "kind": "hold", "uses": "hold_atom_by_prop"},
     {"catalog_id": "O10", "id": "prop.lower", "label": {"zh_TW": "放低道具", "en": "Lower a prop"}, "kind": "reverse_pose", "pose": "prop_pickup_03_lift_carrot_preview.json", "next": "O11"},
     {"catalog_id": "O11", "id": "prop.release", "label": {"zh_TW": "放下道具", "en": "Release or put down a prop"}, "kind": "reverse_pose", "pose": "prop_pickup_02_reach_carrot_preview.json", "next": "O12"},
     {"catalog_id": "O12", "id": "prop.return_idle", "label": {"zh_TW": "道具互動後回到待機", "en": "Return to idle"}, "kind": "delegated", "uses": "H01_or_view_idle"}
