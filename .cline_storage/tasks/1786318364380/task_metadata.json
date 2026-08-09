@@ -1,0 +1,37 @@
+{
+  "files_in_context": [
+    {
+      "path": "docs/LLM_PERSONALITY_ARCHITECTURE.md",
+      "record_state": "active",
+      "record_source": "read_tool",
+      "cline_read_date": 1786318396599,
+      "cline_edit_date": null,
+      "user_edit_date": null
+    },
+    {
+      "path": "README.md",
+      "record_state": "active",
+      "record_source": "read_tool",
+      "cline_read_date": 1786318404649,
+      "cline_edit_date": null,
+      "user_edit_date": null
+    },
+    {
+      "path": "docs/MCP_CONNECTION_TEMPLATE.md",
+      "record_state": "active",
+      "record_source": "cline_edited",
+      "cline_read_date": 1786318429967,
+      "cline_edit_date": 1786318429967,
+      "user_edit_date": null
+    }
+  ],
+  "model_usage": [
+    {
+      "ts": 1786318364394,
+      "model_id": "GPT-5.4",
+      "model_provider_id": "openai",
+      "mode": "act"
+    }
+  ],
+  "environment_history": []
+}
